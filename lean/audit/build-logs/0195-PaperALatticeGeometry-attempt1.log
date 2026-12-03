@@ -1,0 +1,2 @@
+'GoldbachAudit.PaperA.paperLattice_fundamentalDomain_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperDiamond_volume' depends on axioms: [propext, Classical.choice, Quot.sound]

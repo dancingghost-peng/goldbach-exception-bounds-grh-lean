@@ -1,0 +1,5 @@
+GoldbachAudit.PaperA.paperCoprimeMobiusPhiSum_gt_thirteen_twentieths (N T : ℕ) (hN : Even N) (hT : 600000 ≤ T) :
+  13 / 20 < GoldbachAudit.PaperA.paperCoprimeMobiusPhiSum N T
+'GoldbachAudit.PaperA.paperCoprimeMobiusPhiSum_gt_thirteen_twentieths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

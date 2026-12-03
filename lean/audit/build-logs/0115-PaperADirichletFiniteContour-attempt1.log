@@ -1,0 +1,27 @@
+GoldbachAudit.PaperA.paperCompletedL_zero_has_index {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  {rho : ℂ} (hZero : paperCompletedL χ rho = 0) : ∃ p, GoldbachAudit.PaperA.dirichletZeroPoint χ p = rho
+'GoldbachAudit.PaperA.paperCompletedL_zero_has_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.boundedDirichletZeroIndices_finite {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) (T : ℝ) : (GoldbachAudit.PaperA.boundedDirichletZeroIndices χ T).Finite
+'GoldbachAudit.PaperA.boundedDirichletZeroIndices_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.LFunction_order_eq_completion {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  {rho : ℂ} (h0 : 0 < rho.re) :
+  analyticOrderNatAt (DirichletCharacter.LFunction χ) rho = analyticOrderNatAt (paperCompletedL χ) rho
+'GoldbachAudit.PaperA.LFunction_order_eq_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.LFunction_weighted_zero_principal_part {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  {rho : ℂ} (h0 : 0 < rho.re) {H : ℂ → ℂ} (hH : AnalyticAt ℂ H rho) :
+  ∃ g,
+    AnalyticAt ℂ g rho ∧
+      ∀ᶠ (z : ℂ) in 𝓝[≠] rho,
+        -logDeriv (DirichletCharacter.LFunction χ) z * H z =
+          -(↑(analyticOrderNatAt (paperCompletedL χ) rho) * H rho) / (z - rho) + g z
+'GoldbachAudit.PaperA.LFunction_weighted_zero_principal_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.dirichletContour_truncated_residue {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) (grh : PrimitiveDirichletGRH) {T : ℝ} (hT : 0 < T)
+  (hAvoid : ∀ (rho : ℂ), paperCompletedL χ rho = 0 → |rho.im| ≠ T) (H : ℂ → ℂ)
+  (hH : ∀ (s : ℂ), 0 < s.re → AnalyticAt ℂ H s) :
+  realBoundary (fun s => -logDeriv (DirichletCharacter.LFunction χ) s * H s) (1 / 4) 2 (-T) T =
+    2 * ↑Real.pi * I *
+      ∑ rho ∈ GoldbachAudit.PaperA.dirichletHeightPoints hχ hPrimitive T,
+        -(↑(analyticOrderNatAt (paperCompletedL χ) rho) * H rho)
+'GoldbachAudit.PaperA.dirichletContour_truncated_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,17 @@
+PaperAHeightSelection.lean:76:6: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PaperAHeightSelection.lean:76:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GoldbachAudit.PaperA.exists_height_separated_from_finset.{u_1} {iota : Type u_1} (s : Finset iota) (gamma : iota → ℝ)
+  (a : ℝ) : ∃ t ∈ Ioo a (a + 1), ∀ i ∈ s, 1 / (4 * (↑s.card + 1)) ≤ |t - gamma i|
+'GoldbachAudit.PaperA.exists_height_separated_from_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.exists_zeta_separated_height (grh : PaperADirichletFoundation.PrimitiveDirichletGRH) (a : ℝ) :
+  ∃ t ∈ Ioo a (a + 1),
+    ∃ delta,
+      0 < delta ∧
+        delta ≤ 1 ∧
+          1 / delta ≤ 5 * (PaperADirichletFoundation.paperUq 1 a + PaperADirichletFoundation.paperUq 1 (a + 1)) ∧
+            ∀ (p : PaperAZetaFoundation.PaperZetaZeroIndex), delta ≤ |t - (Complex.Hadamard.divisorZeroIndex₀_val p).im|
+'GoldbachAudit.PaperA.exists_zeta_separated_height' depends on axioms: [propext, Classical.choice, Quot.sound]

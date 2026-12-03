@@ -1,0 +1,3 @@
+PaperADirichletFoundation.norm_LFunction_logDeriv_le_two {q : ℕ} [NeZero q] (χ : DirichletCharacter ℂ q) {s : ℂ}
+  (hs : s.re = 2) : ‖logDeriv (DirichletCharacter.LFunction χ) s‖ ≤ 2
+'PaperADirichletFoundation.norm_LFunction_logDeriv_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]

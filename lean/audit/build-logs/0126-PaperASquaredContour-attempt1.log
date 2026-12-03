@@ -1,0 +1,23 @@
+GoldbachAudit.PaperA.boundedZetaZeroIndices_finite (grh : PrimitiveDirichletGRH) (T : ℝ) :
+  (GoldbachAudit.PaperA.boundedZetaZeroIndices T).Finite
+'GoldbachAudit.PaperA.boundedZetaZeroIndices_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.mem_zetaHeightPoints (grh : PrimitiveDirichletGRH) (T : ℝ) (rho : ℂ) :
+  rho ∈ GoldbachAudit.PaperA.zetaHeightPoints grh T ↔ paperZetaCompletion rho = 0 ∧ |rho.im| < T
+'GoldbachAudit.PaperA.mem_zetaHeightPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.one_not_mem_zetaHeightPoints (grh : PrimitiveDirichletGRH) (T : ℝ) :
+  1 ∉ GoldbachAudit.PaperA.zetaHeightPoints grh T
+'GoldbachAudit.PaperA.one_not_mem_zetaHeightPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.sum_squaredPoleResidue (grh : PrimitiveDirichletGRH) (T X : ℝ) :
+  ∑ rho ∈ GoldbachAudit.PaperA.squaredPoleFinset grh T, GoldbachAudit.PaperA.squaredPoleResidue X rho =
+    13 / 6 * ↑X -
+      ∑ rho ∈ GoldbachAudit.PaperA.zetaHeightPoints grh T,
+        ↑(analyticOrderNatAt paperZetaCompletion rho) * GoldbachAudit.PaperA.scaledSquaredMellin X rho
+'GoldbachAudit.PaperA.sum_squaredPoleResidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.squaredContour_truncated_residue {X T : ℝ} (hX : 0 < X) (hT : 0 < T) (grh : PrimitiveDirichletGRH)
+  (hAvoid : ∀ (rho : ℂ), paperZetaCompletion rho = 0 → |rho.im| ≠ T) :
+  realBoundary (GoldbachAudit.PaperA.squaredContourIntegrand X) (1 / 4) 2 (-T) T =
+    2 * ↑Real.pi * I *
+      (13 / 6 * ↑X -
+        ∑ rho ∈ GoldbachAudit.PaperA.zetaHeightPoints grh T,
+          ↑(analyticOrderNatAt paperZetaCompletion rho) * GoldbachAudit.PaperA.scaledSquaredMellin X rho)
+'GoldbachAudit.PaperA.squaredContour_truncated_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

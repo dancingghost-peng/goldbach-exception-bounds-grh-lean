@@ -1,0 +1,2 @@
+'GoldbachAudit.PaperA.paperMajorArc_scalar_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperMajorArc_bound_of_local_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]

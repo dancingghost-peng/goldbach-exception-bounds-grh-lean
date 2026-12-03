@@ -1,0 +1,20 @@
+GoldbachAudit.PaperA.twistedDirichlet_contour_infinite {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} {X : ℝ}
+  (hX : 1 ≤ X) (grh : PrimitiveDirichletGRH) (hχ : χ ≠ 1) (hPrimitive : χ.IsPrimitive) (B : ℝ) :
+  GoldbachAudit.PaperA.twistedVerticalIntegralValue (GoldbachAudit.PaperA.twistedDirichletVerticalIntegrand χ X B 2) =
+    -∑' (p : PaperZeroIndex χ),
+          GoldbachAudit.PaperA.scaledTwistedMellin X B (GoldbachAudit.PaperA.dirichletZeroPoint χ p) +
+      GoldbachAudit.PaperA.twistedDirichletLeftRemainder χ X B
+'GoldbachAudit.PaperA.twistedDirichlet_contour_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.twistedDirichlet_explicit_formula {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} {X : ℝ}
+  (hX : 1 ≤ X) (grh : PrimitiveDirichletGRH) (hχ : χ ≠ 1) (hPrimitive : χ.IsPrimitive) (B : ℝ) :
+  ∑' (n : ℕ), ((fun n => χ ↑n) * fun n => ↑(Λ n)) n * GoldbachAudit.PaperA.paperTwistedWeight B (↑n / X) =
+    -∑' (p : PaperZeroIndex χ),
+          GoldbachAudit.PaperA.scaledTwistedMellin X B (GoldbachAudit.PaperA.dirichletZeroPoint χ p) +
+      GoldbachAudit.PaperA.twistedDirichletLeftRemainder χ X B
+'GoldbachAudit.PaperA.twistedDirichlet_explicit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.norm_twistedDirichlet_sum_le_44_32 {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} {X : ℝ}
+  (hX : 1 ≤ X) (grh : PrimitiveDirichletGRH) (hχ : χ ≠ 1) (hPrimitive : χ.IsPrimitive) (B : ℝ) :
+  ‖∑' (n : ℕ), ((fun n => χ ↑n) * fun n => ↑(Λ n)) n * GoldbachAudit.PaperA.paperTwistedWeight B (↑n / X)‖ ≤
+    44 * √(X * (1 + |B|)) * GoldbachAudit.PaperA.mellinLogBudget q (7 * (1 + |B|)) +
+      32 * X ^ (1 / 4) * √(1 + |B|) * GoldbachAudit.PaperA.mellinLogBudget q (7 * (1 + |B|))
+'GoldbachAudit.PaperA.norm_twistedDirichlet_sum_le_44_32' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,43 @@
+PaperARectangleDecomposition.integral_three_adjacent (f : ℝ → ℂ) (hf : Continuous f) (a x1 x2 b : ℝ) :
+  ((∫ (x : ℝ) in a..x1, f x) + ∫ (x : ℝ) in x1..x2, f x) + ∫ (x : ℝ) in x2..b, f x = ∫ (x : ℝ) in a..b, f x
+'PaperARectangleDecomposition.integral_three_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperARectangleDecomposition.realBoundary_annulus_decomposition (f : ℂ → ℂ) (a b c d x1 x2 y1 y2 : ℝ)
+  (hy1 : Continuous fun x => f (↑x + ↑y1 * I)) (hy2 : Continuous fun x => f (↑x + ↑y2 * I))
+  (ha : Continuous fun y => f (↑a + ↑y * I)) (hb : Continuous fun y => f (↑b + ↑y * I)) :
+  PaperARectangleDecomposition.realBoundary f a b c d - PaperARectangleDecomposition.realBoundary f x1 x2 y1 y2 =
+    PaperARectangleDecomposition.realBoundary f a b c y1 + PaperARectangleDecomposition.realBoundary f a b y2 d +
+        PaperARectangleDecomposition.realBoundary f a x1 y1 y2 +
+      PaperARectangleDecomposition.realBoundary f x2 b y1 y2
+'PaperARectangleDecomposition.realBoundary_annulus_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperARectangleDecomposition.realBoundary_eq_zero_of_differentiableOn (f : ℂ → ℂ) (a b c d : ℝ)
+  (hf : DifferentiableOn ℂ f (uIcc a b ×ℂ uIcc c d)) : PaperARectangleDecomposition.realBoundary f a b c d = 0
+'PaperARectangleDecomposition.realBoundary_eq_zero_of_differentiableOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperARectangleDecomposition.realBoundary_inv_eq_zero_of_avoids (rho : ℂ) (a b c d : ℝ)
+  (hAvoid : ∀ z ∈ uIcc a b ×ℂ uIcc c d, z ≠ rho) :
+  PaperARectangleDecomposition.realBoundary (fun z => (z - rho)⁻¹) a b c d = 0
+'PaperARectangleDecomposition.realBoundary_inv_eq_zero_of_avoids' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperARectangleDecomposition.reciprocal_horizontal_continuous (rho : ℂ) (y : ℝ) (hy : y ≠ rho.im) :
+  Continuous fun x => (↑x + ↑y * I - rho)⁻¹
+'PaperARectangleDecomposition.reciprocal_horizontal_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperARectangleDecomposition.reciprocal_vertical_continuous (rho : ℂ) (x : ℝ) (hx : x ≠ rho.re) :
+  Continuous fun y => (↑x + ↑y * I - rho)⁻¹
+'PaperARectangleDecomposition.reciprocal_vertical_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperARectangleDecomposition.realBoundary_inv_eq_zero_of_outside (rho : ℂ) (a b c d : ℝ) (hab : a ≤ b) (hcd : c ≤ d)
+  (hOutside : d < rho.im ∨ rho.im < c ∨ b < rho.re ∨ rho.re < a) :
+  PaperARectangleDecomposition.realBoundary (fun z => (z - rho)⁻¹) a b c d = 0
+'PaperARectangleDecomposition.realBoundary_inv_eq_zero_of_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperARectangleDecomposition.realBoundary_inv_eq_inner (rho : ℂ) (a b c d x1 x2 y1 y2 : ℝ) (ha : a ≤ x1) (hb : x2 ≤ b)
+  (hc : c ≤ y1) (hd : y2 ≤ d) (hx1 : x1 < rho.re) (hx2 : rho.re < x2) (hy1 : y1 < rho.im) (hy2 : rho.im < y2) :
+  PaperARectangleDecomposition.realBoundary (fun z => (z - rho)⁻¹) a b c d =
+    PaperARectangleDecomposition.realBoundary (fun z => (z - rho)⁻¹) x1 x2 y1 y2
+'PaperARectangleDecomposition.realBoundary_inv_eq_inner' depends on axioms: [propext, Classical.choice, Quot.sound]

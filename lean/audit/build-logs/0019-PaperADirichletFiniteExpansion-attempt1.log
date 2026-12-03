@@ -1,0 +1,5 @@
+'GoldbachAudit.PaperA.paperCharacter_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperCharacterCoefficient_norm_square_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachAudit.PaperA.paperCharacterCoefficient_norm_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]

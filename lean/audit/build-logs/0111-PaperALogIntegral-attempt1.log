@@ -1,0 +1,32 @@
+PaperALogIntegral.positiveTail_integrable : Integrable PaperALogIntegral.positiveTail volume
+'PaperALogIntegral.positiveTail_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperALogIntegral.positiveTail_integral : ∫ (t : ℝ), PaperALogIntegral.positiveTail t = 2
+'PaperALogIntegral.positiveTail_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperALogIntegral.doubleTail_integrable : Integrable PaperALogIntegral.doubleTail volume
+'PaperALogIntegral.doubleTail_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperALogIntegral.doubleTail_integral : ∫ (t : ℝ), PaperALogIntegral.doubleTail t = 4
+'PaperALogIntegral.doubleTail_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperALogIntegral.doubleTail_eq (t : ℝ) : PaperALogIntegral.doubleTail t = if 1 < |t| then |t| ^ (-3 / 2) else 0
+'PaperALogIntegral.doubleTail_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperALogIntegral.log_two_le_five_sixths : log 2 ≤ 5 / 6
+'PaperALogIntegral.log_two_le_five_sixths' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperALogIntegral.log_eight_eq : log 8 = 3 * log 2
+'PaperALogIntegral.log_eight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperALogIntegral.logarithmic_pointwise_bound (t : ℝ) :
+  (10 + log (4 + |t|)) / (1 + t ^ 2) ≤ (10 + 3 * log 2) / (1 + t ^ 2) + PaperALogIntegral.doubleTail t
+'PaperALogIntegral.logarithmic_pointwise_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperALogIntegral.logarithmic_majorant_integrable :
+  Integrable (fun t => (10 + 3 * log 2) / (1 + t ^ 2) + PaperALogIntegral.doubleTail t) volume
+'PaperALogIntegral.logarithmic_majorant_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperALogIntegral.logarithmic_majorant_integral :
+  ∫ (t : ℝ), (10 + 3 * log 2) / (1 + t ^ 2) + PaperALogIntegral.doubleTail t = (10 + 3 * log 2) * π + 4
+'PaperALogIntegral.logarithmic_majorant_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperALogIntegral.logarithmic_integrable : Integrable (fun t => (10 + log (4 + |t|)) / (1 + t ^ 2)) volume
+'PaperALogIntegral.logarithmic_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperALogIntegral.logarithmic_integral_le_majorant :
+  ∫ (t : ℝ), (10 + log (4 + |t|)) / (1 + t ^ 2) ≤ (10 + 3 * log 2) * π + 4
+'PaperALogIntegral.logarithmic_integral_le_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperALogIntegral.logarithmic_integral_lt_forty_four : ∫ (t : ℝ), (10 + log (4 + |t|)) / (1 + t ^ 2) < 44
+'PaperALogIntegral.logarithmic_integral_lt_forty_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperALogIntegral.logarithmic_integral_le_forty_four : ∫ (t : ℝ), (10 + log (4 + |t|)) / (1 + t ^ 2) ≤ 44
+'PaperALogIntegral.logarithmic_integral_le_forty_four' depends on axioms: [propext, Classical.choice, Quot.sound]

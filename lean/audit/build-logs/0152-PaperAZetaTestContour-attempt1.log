@@ -1,0 +1,7 @@
+GoldbachAudit.PaperA.zetaTestContour_truncated_residue {T : ℝ} (H : ℂ → ℂ)
+  (hAnalytic : ∀ (s : ℂ), 0 < s.re → AnalyticAt ℂ H s) (hT : 0 < T) (grh : PrimitiveDirichletGRH)
+  (hAvoid : ∀ (rho : ℂ), paperZetaCompletion rho = 0 → |rho.im| ≠ T) :
+  realBoundary (GoldbachAudit.PaperA.zetaTestContourIntegrand H) (1 / 4) 2 (-T) T =
+    2 * ↑Real.pi * I *
+      (H 1 - ∑ rho ∈ GoldbachAudit.PaperA.zetaHeightPoints grh T, ↑(analyticOrderNatAt paperZetaCompletion rho) * H rho)
+'GoldbachAudit.PaperA.zetaTestContour_truncated_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

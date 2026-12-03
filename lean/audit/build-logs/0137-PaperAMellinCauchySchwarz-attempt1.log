@@ -1,0 +1,8 @@
+GoldbachAudit.PaperA.mellinFourierTrace_cauchy {q : ℕ} [NeZero q] {f h : ℝ → ℂ} {T : ℝ} (hT : 0 < T)
+  (hf : Integrable f volume) (hfTwo : MemLp f 2 volume) (hh : Integrable h volume) (hhTwo : MemLp h 2 volume)
+  (hDeriv : ∀ (ξ : ℝ), 𝓕 h ξ = ↑(2 * Real.pi * ξ) * Complex.I * 𝓕 f ξ) :
+  Integrable (fun t => PaperADirichletFoundation.paperUq q t * ‖GoldbachAudit.PaperA.mellinFourierTrace f t‖) volume ∧
+    ∫ (t : ℝ), PaperADirichletFoundation.paperUq q t * ‖GoldbachAudit.PaperA.mellinFourierTrace f t‖ ≤
+      21 / 10 * GoldbachAudit.PaperA.mellinLogBudget q T * √(2 * Real.pi * T) *
+        √((∫ (v : ℝ), ‖f v‖ ^ 2) + T⁻¹ ^ 2 * ∫ (v : ℝ), ‖h v‖ ^ 2)
+'GoldbachAudit.PaperA.mellinFourierTrace_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]

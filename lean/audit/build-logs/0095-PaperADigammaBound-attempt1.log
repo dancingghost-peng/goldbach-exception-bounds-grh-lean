@@ -1,0 +1,8 @@
+'PaperADigammaBound.norm_digamma_summand_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperADigammaBound.re_digamma_summand_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperADigammaBound.digamma_re_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperADigammaBound.digamma_parity_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperADigammaBound.hasSum_reciprocal_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperADigammaBound.norm_reciprocal_difference_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperADigammaBound.norm_digamma_add_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperADigammaBound.norm_digamma_add_seven_eighths_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]

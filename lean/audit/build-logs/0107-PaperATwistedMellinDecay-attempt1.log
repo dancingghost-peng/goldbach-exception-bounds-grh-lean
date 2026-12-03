@@ -1,0 +1,21 @@
+GoldbachAudit.PaperA.paperTwistedSlopeMellin_integration_by_parts {s : ℂ} (hs : 0 < s.re) (B : ℝ) :
+  (s + 1) * GoldbachAudit.PaperA.paperTwistedSlopeMellin B s +
+      GoldbachAudit.PaperA.paperTwistFrequency B * GoldbachAudit.PaperA.paperTwistedSlopeMellin B (s + 1) =
+    GoldbachAudit.PaperA.paperTwistedMellinAtoms B s
+'GoldbachAudit.PaperA.paperTwistedSlopeMellin_integration_by_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_numerator_identity {s : ℂ} (hs : 0 < s.re) (B : ℝ) :
+  s * (s + 1) * GoldbachAudit.PaperA.paperTwistedMellin B s = GoldbachAudit.PaperA.paperTwistedMellinNumerator B s
+'GoldbachAudit.PaperA.paperTwistedMellin_numerator_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_eq_numerator {s : ℂ} (hs : 0 < s.re) (B : ℝ) :
+  GoldbachAudit.PaperA.paperTwistedMellin B s = GoldbachAudit.PaperA.paperTwistedMellinNumerator B s / (s * (s + 1))
+'GoldbachAudit.PaperA.paperTwistedMellin_eq_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.norm_paperTwistedMellin_horizontal_le (B : ℝ) {sigma t : ℝ} (hLo : 1 / 4 ≤ sigma) (hHi : sigma ≤ 2)
+  (hT : 0 < |t|) :
+  ‖GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I)‖ ≤
+    GoldbachAudit.PaperA.paperTwistedMellinDecayConstant B / t ^ 2
+'GoldbachAudit.PaperA.norm_paperTwistedMellin_horizontal_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperTwistedWeight_mellin_inversion (B : ℝ) {x : ℝ} (hx : 0 < x) :
+  mellinInv 2 (GoldbachAudit.PaperA.paperTwistedMellin B) x = GoldbachAudit.PaperA.paperTwistedWeight B x
+'GoldbachAudit.PaperA.paperTwistedWeight_mellin_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]

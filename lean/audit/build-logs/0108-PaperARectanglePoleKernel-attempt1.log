@@ -1,0 +1,7 @@
+PaperARectanglePoleKernel.unit_square_pole_integral :
+  PaperARectanglePoleKernel.rectangleBoundary (fun z => z⁻¹) (-1 - I) (1 + I) = 2 * ↑Real.pi * I
+'PaperARectanglePoleKernel.unit_square_pole_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperARectanglePoleKernel.centered_square_pole_integral (rho : ℂ) {r : ℝ} (hr : 0 < r) :
+  PaperARectanglePoleKernel.rectangleBoundary (fun s => (s - rho)⁻¹) (rho - ↑r - ↑r * I) (rho + ↑r + ↑r * I) =
+    2 * ↑Real.pi * I
+'PaperARectanglePoleKernel.centered_square_pole_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'GoldbachAudit.PaperA.paperFiniteRationalUnitSum_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperRationalCharacter_total_induction_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachAudit.PaperA.paperRationalCharacter_pole_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

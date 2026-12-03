@@ -1,0 +1,45 @@
+PaperAHorizontalLogDeriv.lean:54:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PaperAHorizontalLogDeriv.lean:54:8: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PaperAHorizontalLogDeriv.lean:54:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+GoldbachAudit.PaperA.reciprocal_strip_difference_le_kernel {rho : ℂ} (hRho : rho.re = 1 / 2) {sigma delta : ℝ}
+  (hLo : 1 / 4 ≤ sigma) (hHi : sigma ≤ 2) (hDelta : 0 < delta) (hDeltaOne : delta ≤ 1) (t : ℝ)
+  (hSeparated : delta ≤ |t - rho.im|) :
+  ‖1 / (↑sigma + ↑t * I - rho) - 1 / (2 + ↑t * I - rho)‖ ≤ 4 / delta * (3 / 2 / ((3 / 2) ^ 2 + (t - rho.im) ^ 2))
+'GoldbachAudit.PaperA.reciprocal_strip_difference_le_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.logDeriv_strip_difference_le_kernel.{u_1} {iota : Type u_1} {f : ℂ → ℂ} (rho : iota → ℂ)
+  (hRho : ∀ (p : iota), (rho p).re = 1 / 2)
+  (hExpansion : ∃ B, ∀ (z : ℂ), f z ≠ 0 → HasSum (fun p => 1 / (z - rho p) + 1 / (rho p - 2)) (logDeriv f z - B))
+  {sigma delta : ℝ} (hLo : 1 / 4 ≤ sigma) (hHi : sigma ≤ 2) (hDelta : 0 < delta) (hDeltaOne : delta ≤ 1) (t : ℝ)
+  (hSeparated : ∀ (p : iota), delta ≤ |t - (rho p).im|) (hLeft : f (↑sigma + ↑t * I) ≠ 0) (hRight : f (2 + ↑t * I) ≠ 0)
+  (hKernel : HasSum (fun p => 3 / 2 / ((3 / 2) ^ 2 + (t - (rho p).im) ^ 2)) (logDeriv f (2 + ↑t * I)).re) :
+  ‖logDeriv f (↑sigma + ↑t * I) - logDeriv f (2 + ↑t * I)‖ ≤ 4 / delta * (logDeriv f (2 + ↑t * I)).re
+'GoldbachAudit.PaperA.logDeriv_strip_difference_le_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperZetaCompletion_horizontal_difference_le
+  (grh : PaperADirichletFoundation.PrimitiveDirichletGRH) {sigma t delta : ℝ} (hLo : 1 / 4 ≤ sigma) (hHi : sigma ≤ 2)
+  (hDelta : 0 < delta) (hDeltaOne : delta ≤ 1)
+  (hSeparated : ∀ (p : PaperAZetaFoundation.PaperZetaZeroIndex), delta ≤ |t - (divisorZeroIndex₀_val p).im|) :
+  ‖logDeriv PaperAZetaFoundation.paperZetaCompletion (↑sigma + ↑t * I) -
+        logDeriv PaperAZetaFoundation.paperZetaCompletion (2 + ↑t * I)‖ ≤
+    2 * PaperADirichletFoundation.paperUq 1 t / delta
+'GoldbachAudit.PaperA.paperZetaCompletion_horizontal_difference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.exists_horizontal_zeta_logDeriv_bound (grh : PaperADirichletFoundation.PrimitiveDirichletGRH) :
+  ∃ C,
+    0 < C ∧
+      ∀ (sigma t delta : ℝ),
+        1 / 4 ≤ sigma →
+          sigma ≤ 2 →
+            1 ≤ |t| →
+              0 < delta →
+                delta ≤ 1 →
+                  (∀ (p : PaperAZetaFoundation.PaperZetaZeroIndex), delta ≤ |t - (divisorZeroIndex₀_val p).im|) →
+                    ‖logDeriv riemannZeta (↑sigma + ↑t * I)‖ ≤
+                      2 * PaperADirichletFoundation.paperUq 1 t / delta + C * Real.log (|t| + 2) + 6
+'GoldbachAudit.PaperA.exists_horizontal_zeta_logDeriv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+GoldbachAudit.PaperA.paperMangoldtSum_energy_budget_under_grh {X : ℝ} (hX : 2 * 10 ^ 18 ≤ X)
+  (grh : GoldbachAudit.PaperA.PrimitiveDirichletGRH) :
+  ∫ (x : AddCircle 1), ‖GoldbachAudit.PaperA.mangoldtSum X x‖ ^ 2 ∂AddCircle.haarAddCircle ≤ 89 / 40 * (X * Real.log X)
+'GoldbachAudit.PaperA.paperMangoldtSum_energy_budget_under_grh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.dyadicCountForActualModel_three_inputs {X : ℝ} (hX : 2 * 10 ^ 18 ≤ X)
+  (grh : GoldbachAudit.PaperA.PrimitiveDirichletGRH)
+  (hSeries : ∀ (n : ℕ), X < ↑n → ↑n ≤ 2 * X → Even n → 13 / 10 ≤ GoldbachAudit.PaperA.paperSingularSeries X n)
+  (hMajor :
+    ∀ t ∈ GoldbachAudit.PaperA.paperMajorArcs X,
+      ‖GoldbachAudit.PaperA.mangoldtSum X t - GoldbachAudit.PaperA.paperMajorModel X t‖ ^ 2 ≤
+        15 * (X * √X * Real.log X ^ 2))
+  (hMinor :
+    ∀ t ∉ GoldbachAudit.PaperA.paperMajorArcs X,
+      ‖GoldbachAudit.PaperA.mangoldtSum X t‖ ^ 2 ≤ 1945 * (X * √X * Real.log X ^ 2)) :
+  ↑(GoldbachAudit.PaperA.dyadicExceptions X).card ≤ ⌊841387550000000000 / 183437884010817 * (√X * Real.log X ^ 3)⌋
+'GoldbachAudit.PaperA.dyadicCountForActualModel_three_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]

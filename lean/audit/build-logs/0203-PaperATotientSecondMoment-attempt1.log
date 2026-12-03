@@ -1,0 +1,2 @@
+GoldbachAudit.PaperA.paper_totient_second_moment (H : ℕ) : ∑ n ∈ Icc 1 H, (↑n / ↑(φ n)) ^ 2 ≤ Real.exp 3 * ↑H
+'GoldbachAudit.PaperA.paper_totient_second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]

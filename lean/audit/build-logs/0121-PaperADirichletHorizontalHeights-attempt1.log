@@ -1,0 +1,12 @@
+GoldbachAudit.PaperA.exists_symmetric_dirichlet_separated_height {q : ℕ} [NeZero q] (grh : PrimitiveDirichletGRH)
+  {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1) (hPrimitive : χ.IsPrimitive) {a : ℝ} (ha : 0 ≤ a) :
+  ∃ t ∈ Ioo a (a + 1),
+    ∃ delta,
+      0 < delta ∧
+        delta ≤ 1 ∧
+          1 / delta ≤ 32 * paperUq q t ∧
+            (∀ (p : PaperZeroIndex χ), delta ≤ |t - (divisorZeroIndex₀_val p).im|) ∧
+              ∀ (p : PaperZeroIndex χ), delta ≤ |-t - (divisorZeroIndex₀_val p).im|
+'GoldbachAudit.PaperA.exists_symmetric_dirichlet_separated_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

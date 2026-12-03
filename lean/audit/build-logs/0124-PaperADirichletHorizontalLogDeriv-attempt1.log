@@ -1,0 +1,23 @@
+GoldbachAudit.PaperA.paperCompletedL_horizontal_difference_le {q : ℕ} [NeZero q] (grh : PrimitiveDirichletGRH)
+  {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1) (hPrimitive : χ.IsPrimitive) {sigma t delta : ℝ} (hLo : 1 / 4 ≤ sigma)
+  (hHi : sigma ≤ 2) (hDelta : 0 < delta) (hDeltaOne : delta ≤ 1)
+  (hSeparated : ∀ (p : PaperZeroIndex χ), delta ≤ |t - (divisorZeroIndex₀_val p).im|) :
+  ‖logDeriv (paperCompletedL χ) (↑sigma + ↑t * I) - logDeriv (paperCompletedL χ) (2 + ↑t * I)‖ ≤ 2 * paperUq q t / delta
+'GoldbachAudit.PaperA.paperCompletedL_horizontal_difference_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.exists_horizontal_dirichlet_logDeriv_bound {q : ℕ} [NeZero q] (grh : PrimitiveDirichletGRH)
+  {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1) (hPrimitive : χ.IsPrimitive) :
+  ∃ C,
+    0 < C ∧
+      ∀ (sigma t delta : ℝ),
+        1 / 4 ≤ sigma →
+          sigma ≤ 2 →
+            0 < delta →
+              delta ≤ 1 →
+                (∀ (p : PaperZeroIndex χ), delta ≤ |t - (divisorZeroIndex₀_val p).im|) →
+                  ‖logDeriv (DirichletCharacter.LFunction χ) (↑sigma + ↑t * I)‖ ≤
+                    2 * paperUq q t / delta + C * Real.log (|t| + 2) + 2
+'GoldbachAudit.PaperA.exists_horizontal_dirichlet_logDeriv_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,16 @@
+GoldbachAudit.PaperA.actualFourier_hasDerivAt_moment {f : ℝ → ℂ} (hf : Integrable f volume)
+  (hvf : Integrable (fun x => ↑x * f x) volume) (xi : ℝ) :
+  HasDerivAt (𝓕 f) (-(2 * ↑Real.pi * I) * 𝓕 (fun x => ↑x * f x) xi) xi
+'GoldbachAudit.PaperA.actualFourier_hasDerivAt_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.actualFourier_moment_derivative {f h : ℝ → ℂ} (hf : Integrable f volume) (hh : Integrable h volume)
+  (hvf : Integrable (fun x => ↑x * f x) volume) (hvh : Integrable (fun x => ↑x * h x) volume)
+  (hFourier : ∀ (xi : ℝ), 𝓕 h xi = ↑(2 * Real.pi * xi) * I * 𝓕 f xi) (xi : ℝ) :
+  𝓕 (fun x => f x + ↑x * h x) xi = ↑(2 * Real.pi * xi) * I * 𝓕 (fun x => ↑x * f x) xi
+'GoldbachAudit.PaperA.actualFourier_moment_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.actualFourierTrace_hasDerivAt {f : ℝ → ℂ} (hf : Integrable f volume)
+  (hvf : Integrable (fun x => ↑x * f x) volume) (t : ℝ) :
+  HasDerivAt (fun t => 𝓕 f (t / (2 * Real.pi))) (-I * 𝓕 (fun x => ↑x * f x) (t / (2 * Real.pi))) t
+'GoldbachAudit.PaperA.actualFourierTrace_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.actualFourierTrace_contDiff_one {f : ℝ → ℂ} (hf : Integrable f volume)
+  (hvf : Integrable (fun x => ↑x * f x) volume) : ContDiff ℝ 1 fun t => 𝓕 f (t / (2 * Real.pi))
+'GoldbachAudit.PaperA.actualFourierTrace_contDiff_one' depends on axioms: [propext, Classical.choice, Quot.sound]

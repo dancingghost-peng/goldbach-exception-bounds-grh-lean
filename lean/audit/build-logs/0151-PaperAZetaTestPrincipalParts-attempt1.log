@@ -1,0 +1,3 @@
+GoldbachAudit.PaperA.zetaTest_pole_principal_part {H : ℂ → ℂ} (hH : AnalyticAt ℂ H 1) :
+  ∃ g, AnalyticAt ℂ g 1 ∧ ∀ᶠ (z : ℂ) in 𝓝[≠] 1, -logDeriv riemannZeta z * H z = H 1 / (z - 1) + g z
+'GoldbachAudit.PaperA.zetaTest_pole_principal_part' depends on axioms: [propext, Classical.choice, Quot.sound]

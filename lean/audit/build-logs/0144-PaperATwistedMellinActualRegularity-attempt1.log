@@ -1,0 +1,26 @@
+GoldbachAudit.PaperA.paperTwistedMellin_actual_vertical_hasDerivAt {sigma : ℝ} (hs0 : 1 / 4 ≤ sigma)
+  (hs1 : sigma ≤ 1 / 2) (B t : ℝ) :
+  HasDerivAt (fun t => GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I))
+    (GoldbachAudit.PaperA.paperTwistedMellinVerticalDerivative sigma B t) t
+'GoldbachAudit.PaperA.paperTwistedMellin_actual_vertical_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_actual_vertical_deriv_eq {sigma : ℝ} (hs0 : 1 / 4 ≤ sigma) (hs1 : sigma ≤ 1 / 2)
+  (B : ℝ) :
+  (deriv fun t => GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I)) =
+    GoldbachAudit.PaperA.paperTwistedMellinVerticalDerivative sigma B
+'GoldbachAudit.PaperA.paperTwistedMellin_actual_vertical_deriv_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_actual_vertical_contDiff {sigma : ℝ} (hs0 : 1 / 4 ≤ sigma) (hs1 : sigma ≤ 1 / 2)
+  (B : ℝ) : ContDiff ℝ 1 fun t => GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I)
+'GoldbachAudit.PaperA.paperTwistedMellin_actual_vertical_contDiff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.paperTwistedPhysical_actual_moment_fourier_derivative {sigma : ℝ} (hs0 : 1 / 4 ≤ sigma)
+  (hs1 : sigma ≤ 1 / 2) (B xi : ℝ) :
+  𝓕 (GoldbachAudit.PaperA.paperTwistedMellinPhysicalMomentDerivative sigma B) xi =
+    ↑(2 * Real.pi * xi) * I * 𝓕 (fun v => ↑v * GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B v) xi
+'GoldbachAudit.PaperA.paperTwistedPhysical_actual_moment_fourier_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

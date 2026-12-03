@@ -1,0 +1,16 @@
+GoldbachAudit.PaperA.twistedDirichlet_quarter_integrable_and_budget {q : ℕ} [NeZero q] {X : ℝ} (hX : 0 < X)
+  (grh : PrimitiveDirichletGRH) {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1) (hPrimitive : χ.IsPrimitive) (B : ℝ) :
+  Integrable (GoldbachAudit.PaperA.twistedDirichletVerticalIntegrand χ X B (1 / 4)) volume ∧
+    ‖GoldbachAudit.PaperA.twistedDirichletLeftRemainder χ X B‖ ≤
+      32 * X ^ (1 / 4) * √(1 + |B|) * GoldbachAudit.PaperA.mellinLogBudget q (7 * (1 + |B|))
+'GoldbachAudit.PaperA.twistedDirichlet_quarter_integrable_and_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.twistedZeta_quarter_integrable_and_budget {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH)
+  (B : ℝ) :
+  Integrable (GoldbachAudit.PaperA.twistedZetaVerticalIntegrand X B (1 / 4)) volume ∧
+    ‖GoldbachAudit.PaperA.twistedZetaLeftRemainder X B‖ ≤
+      32 * X ^ (1 / 4) * √(1 + |B|) * GoldbachAudit.PaperA.mellinLogBudget 1 (7 * (1 + |B|))
+'GoldbachAudit.PaperA.twistedZeta_quarter_integrable_and_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

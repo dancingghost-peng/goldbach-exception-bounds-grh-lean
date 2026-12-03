@@ -1,0 +1,3 @@
+GoldbachAudit.PaperA.paperCoprimeMobiusPhiSum_pos (N T : ℕ) (hN : Even N) (hT : 1 ≤ T) :
+  0 < GoldbachAudit.PaperA.paperCoprimeMobiusPhiSum N T
+'GoldbachAudit.PaperA.paperCoprimeMobiusPhiSum_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

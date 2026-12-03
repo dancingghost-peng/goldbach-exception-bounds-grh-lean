@@ -1,0 +1,2 @@
+'GoldbachAudit.PaperA.paperMajorModel_tail_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperMajorModel_tail_scalar_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

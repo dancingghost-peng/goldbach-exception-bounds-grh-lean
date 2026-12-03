@@ -1,0 +1,20 @@
+PaperADirichletGammaLog.lean:82:10: warning: This simp argument is unused:
+  G
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Function.comp_def, div_eq_mul_inv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaperADirichletGammaLog.lean:82:13: warning: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [G, div_eq_mul_inv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+PaperADirichletFoundation.paperCompletedL_logDeriv_eq {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  {s : ℂ} (hs : 0 < s.re) (hL : DirichletCharacter.LFunction χ s ≠ 0) :
+  logDeriv (PaperADirichletFoundation.paperCompletedL χ) s =
+    ↑(Real.log ↑q - Real.log Real.pi) / 2 + ((s + PaperADirichletFoundation.completedParity χ) / 2).digamma / 2 +
+      logDeriv (DirichletCharacter.LFunction χ) s
+'PaperADirichletFoundation.paperCompletedL_logDeriv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'GoldbachAudit.PaperA.paperMangoldtSum_square_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperMangoldtSum_energy_le_log_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperSquaredMangoldtMass_eq_perron' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperMangoldtSum_energy_budget_of_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperMangoldtSum_energy_budget_of_explicit_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

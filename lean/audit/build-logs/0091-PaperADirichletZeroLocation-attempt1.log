@@ -1,0 +1,10 @@
+PaperADirichletFoundation.paperCompletedL_zero_in_strip {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) {s : ℂ} (hz : PaperADirichletFoundation.paperCompletedL χ s = 0) : 0 < s.re ∧ s.re < 1
+'PaperADirichletFoundation.paperCompletedL_zero_in_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+def PaperADirichletFoundation.PrimitiveDirichletGRH : Prop :=
+∀ (q : ℕ) [inst : NeZero q] (χ : DirichletCharacter ℂ q),
+  χ.IsPrimitive → ∀ (s : ℂ), 0 < s.re → s.re < 1 → DirichletCharacter.LFunction χ s = 0 → s.re = 1 / 2
+PaperADirichletFoundation.paperCompletedL_zero_re_eq_half {q : ℕ} [NeZero q]
+  (grh : PaperADirichletFoundation.PrimitiveDirichletGRH) {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) {s : ℂ} (hz : PaperADirichletFoundation.paperCompletedL χ s = 0) : s.re = 1 / 2
+'PaperADirichletFoundation.paperCompletedL_zero_re_eq_half' depends on axioms: [propext, Classical.choice, Quot.sound]

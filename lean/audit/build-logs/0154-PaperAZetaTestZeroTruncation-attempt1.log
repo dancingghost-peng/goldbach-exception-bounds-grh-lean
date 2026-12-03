@@ -1,0 +1,13 @@
+GoldbachAudit.PaperA.twistedZetaHeightMultiplicitySum_tendsto {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH) (B : ℝ)
+  {T : ℕ → ℝ} (hT : Tendsto T atTop atTop) :
+  Tendsto
+    (fun n =>
+      ∑ rho ∈ GoldbachAudit.PaperA.zetaHeightPoints grh (T n),
+        ↑(analyticOrderNatAt paperZetaCompletion rho) * GoldbachAudit.PaperA.scaledTwistedMellin X B rho)
+    atTop
+    (𝓝
+      (∑' (p : PaperZetaZeroIndex),
+        GoldbachAudit.PaperA.scaledTwistedMellin X B (GoldbachAudit.PaperA.zetaZeroPoint p)))
+'GoldbachAudit.PaperA.twistedZetaHeightMultiplicitySum_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

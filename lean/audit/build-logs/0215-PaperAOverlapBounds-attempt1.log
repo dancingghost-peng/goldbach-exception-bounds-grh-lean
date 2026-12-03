@@ -1,0 +1,9 @@
+GoldbachAudit.PaperA.dyadicOverlapCountFromVerification {X : ℝ} (hX : 2 * 10 ^ 18 ≤ X)
+  (hVerification : GoldbachAudit.PaperA.FiniteGoldbachVerification (4 * 10 ^ 18)) :
+  (GoldbachAudit.PaperA.dyadicExceptions X).card ≤ ⌊X⌋₊ - max ⌊X / 2⌋₊ (2 * 10 ^ 18)
+'GoldbachAudit.PaperA.dyadicOverlapCountFromVerification' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.dyadicCountMinFromVerification {X A : ℝ} (hX : 2 * 10 ^ 18 ≤ X)
+  (hVerification : GoldbachAudit.PaperA.FiniteGoldbachVerification (4 * 10 ^ 18))
+  (hAnalytic : ↑(GoldbachAudit.PaperA.dyadicExceptions X).card ≤ ⌊A⌋) :
+  ↑(GoldbachAudit.PaperA.dyadicExceptions X).card ≤ min ⌊A⌋ ↑(⌊X⌋₊ - max ⌊X / 2⌋₊ (2 * 10 ^ 18))
+'GoldbachAudit.PaperA.dyadicCountMinFromVerification' depends on axioms: [propext, Classical.choice, Quot.sound]

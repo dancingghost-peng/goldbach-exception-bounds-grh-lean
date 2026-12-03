@@ -1,0 +1,4 @@
+GoldbachAudit.PaperA.paperLattice_approximation {X : ℝ} (hX : 2 * 10 ^ 18 ≤ X) (alpha : ℝ) :
+  ∃ a h, 0 < h ∧ a.natAbs.Coprime h ∧ ↑h + X * |↑h * alpha - ↑a| ≤ √(2 * X)
+'GoldbachAudit.PaperA.paperLattice_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperLattice_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]

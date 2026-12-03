@@ -1,0 +1,10 @@
+GoldbachAudit.PaperA.exists_symmetric_zeta_separated_height (grh : PaperADirichletFoundation.PrimitiveDirichletGRH)
+  (a : ℝ) :
+  ∃ t ∈ Ioo a (a + 1),
+    ∃ delta,
+      0 < delta ∧
+        delta ≤ 1 ∧
+          1 / delta ≤ 16 * PaperADirichletFoundation.paperUq 1 t ∧
+            (∀ (p : PaperAZetaFoundation.PaperZetaZeroIndex), delta ≤ |t - (divisorZeroIndex₀_val p).im|) ∧
+              ∀ (p : PaperAZetaFoundation.PaperZetaZeroIndex), delta ≤ |-t - (divisorZeroIndex₀_val p).im|
+'GoldbachAudit.PaperA.exists_symmetric_zeta_separated_height' depends on axioms: [propext, Classical.choice, Quot.sound]

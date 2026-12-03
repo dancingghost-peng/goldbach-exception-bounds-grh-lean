@@ -1,0 +1,3 @@
+'GoldbachAudit.PaperA.paperSingularTerm_mul_gcd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperSingularSeries_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperDenominatorCutoff_ge_1200000' depends on axioms: [propext, Classical.choice, Quot.sound]

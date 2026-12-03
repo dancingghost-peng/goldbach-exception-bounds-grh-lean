@@ -1,0 +1,18 @@
+GoldbachAudit.PaperA.dirichletHeightMultiplicitySum_eq_indexSum {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q}
+  (hχ : χ ≠ 1) (hPrimitive : χ.IsPrimitive) (T : ℝ) (H : ℂ → ℂ) :
+  ∑ rho ∈ GoldbachAudit.PaperA.dirichletHeightPoints hχ hPrimitive T,
+      ↑(analyticOrderNatAt (paperCompletedL χ) rho) * H rho =
+    ∑ p ∈ GoldbachAudit.PaperA.dirichletHeightIndexFinset hχ hPrimitive T,
+      H (GoldbachAudit.PaperA.dirichletZeroPoint χ p)
+'GoldbachAudit.PaperA.dirichletHeightMultiplicitySum_eq_indexSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.dirichletHeightMultiplicitySum_tendsto {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) {H : ℂ → ℂ} (hSum : Summable fun p => H (GoldbachAudit.PaperA.dirichletZeroPoint χ p))
+  {T : ℕ → ℝ} (hT : Tendsto T atTop atTop) :
+  Tendsto
+    (fun n =>
+      ∑ rho ∈ GoldbachAudit.PaperA.dirichletHeightPoints hχ hPrimitive (T n),
+        ↑(analyticOrderNatAt (paperCompletedL χ) rho) * H rho)
+    atTop (𝓝 (∑' (p : PaperZeroIndex χ), H (GoldbachAudit.PaperA.dirichletZeroPoint χ p)))
+'GoldbachAudit.PaperA.dirichletHeightMultiplicitySum_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

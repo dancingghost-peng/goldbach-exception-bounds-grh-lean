@@ -1,0 +1,11 @@
+PaperAContinuousTail.lean:70:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PaperAContinuousTail.lean:70:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GoldbachAudit.PaperA.paperContinuousTerm_two_tails {X r : ℝ} (hX : 0 < X) (hr : 0 < r) :
+  (∫ (beta : ℝ) in Iio (-r), ‖GoldbachAudit.PaperA.paperContinuousTerm X beta‖ ^ 2) +
+      ∫ (beta : ℝ) in Ioi r, ‖GoldbachAudit.PaperA.paperContinuousTerm X beta‖ ^ 2 ≤
+    25 / (6 * Real.pi ^ 4 * X ^ 2 * r ^ 3)
+'GoldbachAudit.PaperA.paperContinuousTerm_two_tails' depends on axioms: [propext, Classical.choice, Quot.sound]

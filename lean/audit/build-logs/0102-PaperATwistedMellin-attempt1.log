@@ -1,0 +1,31 @@
+GoldbachAudit.PaperA.paperTwist_hasDerivAt (B u : ℝ) :
+  HasDerivAt (GoldbachAudit.PaperA.paperTwist B)
+    (GoldbachAudit.PaperA.paperTwist B u * GoldbachAudit.PaperA.paperTwistFrequency B) u
+'GoldbachAudit.PaperA.paperTwist_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.affineTwistMellin_integration_by_parts {s : ℂ} (hs : 0 < s.re) (B : ℝ) (c d : ℂ) {a b : ℝ}
+  (ha : 0 ≤ a) (hab : a ≤ b) :
+  (s * ∫ (u : ℝ) in a..b, (c + d * ↑u) * GoldbachAudit.PaperA.paperTwist B u * ↑u ^ (s - 1)) +
+      ∫ (u : ℝ) in a..b,
+        (d + GoldbachAudit.PaperA.paperTwistFrequency B * (c + d * ↑u)) * GoldbachAudit.PaperA.paperTwist B u * ↑u ^ s =
+    (c + d * ↑b) * GoldbachAudit.PaperA.paperTwist B b * ↑b ^ s -
+      (c + d * ↑a) * GoldbachAudit.PaperA.paperTwist B a * ↑a ^ s
+'GoldbachAudit.PaperA.affineTwistMellin_integration_by_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_integration_by_parts {s : ℂ} (hs : 0 < s.re) (B : ℝ) :
+  s * GoldbachAudit.PaperA.paperTwistedMellin B s =
+    -(GoldbachAudit.PaperA.paperTwistedSlopeMellin B s +
+        GoldbachAudit.PaperA.paperTwistFrequency B * GoldbachAudit.PaperA.paperTwistedMellin B (s + 1))
+'GoldbachAudit.PaperA.paperTwistedMellin_integration_by_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.norm_paperTwist (B u : ℝ) : ‖GoldbachAudit.PaperA.paperTwist B u‖ = 1
+'GoldbachAudit.PaperA.norm_paperTwist' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_mellinConvergent {s : ℂ} (hs : 0 < s.re) (B : ℝ) :
+  MellinConvergent (GoldbachAudit.PaperA.paperTwistedWeight B) s
+'GoldbachAudit.PaperA.paperTwistedMellin_mellinConvergent' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_eq_mellin (B : ℝ) (s : ℂ) :
+  GoldbachAudit.PaperA.paperTwistedMellin B s = mellin (GoldbachAudit.PaperA.paperTwistedWeight B) s
+'GoldbachAudit.PaperA.paperTwistedMellin_eq_mellin' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_eq_fourier (B sigma t : ℝ) :
+  GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I) =
+    𝓕 (GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B) (t / (2 * Real.pi))
+'GoldbachAudit.PaperA.paperTwistedMellin_eq_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+GoldbachAudit.PaperA.paperCoprimeMobiusPhiLimit_euler (N : ℕ) :
+  Tendsto (fun H => ∏ p ∈ H.primesBelow, (1 + (GoldbachAudit.PaperA.paperCoprimeSignedAF N) p)) atTop
+    (𝓝 (GoldbachAudit.PaperA.paperCoprimeMobiusPhiLimit N))
+'GoldbachAudit.PaperA.paperCoprimeMobiusPhiLimit_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperCoprimeMobiusPhiLimit_sub_large_prefix_abs_lt (N : ℕ) {T : ℕ} (hT : 600000 ≤ T) :
+  |GoldbachAudit.PaperA.paperCoprimeMobiusPhiLimit N - GoldbachAudit.PaperA.paperCoprimeMobiusPhiSum N T| < 1 / 500
+'GoldbachAudit.PaperA.paperCoprimeMobiusPhiLimit_sub_large_prefix_abs_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

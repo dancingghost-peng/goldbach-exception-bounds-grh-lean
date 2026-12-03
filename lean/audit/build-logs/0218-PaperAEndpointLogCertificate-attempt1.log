@@ -1,0 +1,10 @@
+GoldbachAudit.PaperA.paper_log_four_quintillion_precise :
+  428328260350127129311583104238 / 10 ^ 28 < Real.log (4 * 10 ^ 18) ∧
+    Real.log (4 * 10 ^ 18) < 428328260350127129311583104312 / 10 ^ 28
+'GoldbachAudit.PaperA.paper_log_four_quintillion_precise' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paper_endpoint_floor_four_quintillion :
+  ⌊841387550000000000 / 183437884010817 * (√(4 * 10 ^ 18) * Real.log (4 * 10 ^ 18) ^ 3)⌋ = 720887065137899604
+'GoldbachAudit.PaperA.paper_endpoint_floor_four_quintillion' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paper_endpoint_floor_two_quintillion :
+  ⌊841387550000000000 / 183437884010817 * (√(2 * 10 ^ 18) * Real.log (2 * 10 ^ 18) ^ 3)⌋ = 485395462080828295
+'GoldbachAudit.PaperA.paper_endpoint_floor_two_quintillion' depends on axioms: [propext, Classical.choice, Quot.sound]

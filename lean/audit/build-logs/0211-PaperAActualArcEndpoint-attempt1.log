@@ -1,0 +1,11 @@
+GoldbachAudit.PaperA.dyadicCountForActualModel_two_inputs {X : ℝ} (hX : 2 * 10 ^ 18 ≤ X)
+  (grh : GoldbachAudit.PaperA.PrimitiveDirichletGRH)
+  (hMajor :
+    ∀ t ∈ GoldbachAudit.PaperA.paperMajorArcs X,
+      ‖GoldbachAudit.PaperA.mangoldtSum X t - GoldbachAudit.PaperA.paperMajorModel X t‖ ^ 2 ≤
+        15 * (X * √X * Real.log X ^ 2))
+  (hMinor :
+    ∀ t ∉ GoldbachAudit.PaperA.paperMajorArcs X,
+      ‖GoldbachAudit.PaperA.mangoldtSum X t‖ ^ 2 ≤ 1945 * (X * √X * Real.log X ^ 2)) :
+  ↑(GoldbachAudit.PaperA.dyadicExceptions X).card ≤ ⌊841387550000000000 / 183437884010817 * (√X * Real.log X ^ 3)⌋
+'GoldbachAudit.PaperA.dyadicCountForActualModel_two_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]

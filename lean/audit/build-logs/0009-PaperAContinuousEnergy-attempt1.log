@@ -1,0 +1,15 @@
+PaperAContinuousEnergy.lean:50:6: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PaperAContinuousEnergy.lean:50:10: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PaperAContinuousEnergy.lean:50:10: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+GoldbachAudit.PaperA.paperContinuousTerm_quadratic_decay {X beta : ℝ} (hX : 0 < X) (hBeta : beta ≠ 0) :
+  ‖GoldbachAudit.PaperA.paperContinuousTerm X beta‖ ≤ 10 / (4 * Real.pi ^ 2 * X * beta ^ 2)
+'GoldbachAudit.PaperA.paperContinuousTerm_quadratic_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperContinuousTerm_square_integral {X : ℝ} (hX : 0 < X) :
+  ∫ (beta : ℝ), ‖GoldbachAudit.PaperA.paperContinuousTerm X beta‖ ^ 2 = 13 * X / 6
+'GoldbachAudit.PaperA.paperContinuousTerm_square_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

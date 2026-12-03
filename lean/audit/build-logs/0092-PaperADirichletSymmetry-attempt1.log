@@ -1,0 +1,14 @@
+PaperADirichletFoundation.paperCompletedL_inv_conj {q : ℕ} [NeZero q] (χ : DirichletCharacter ℂ q) (hχ : χ ≠ 1)
+  (s : ℂ) :
+  PaperADirichletFoundation.paperCompletedL χ⁻¹ s =
+    (starRingEnd ℂ) (PaperADirichletFoundation.paperCompletedL χ ((starRingEnd ℂ) s))
+'PaperADirichletFoundation.paperCompletedL_inv_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperADirichletFoundation.logDeriv_re_zero_of_reflection {f : ℂ → ℂ} {ε s : ℂ} (hf : Differentiable ℂ f)
+  (hReflection : ∀ (z : ℂ), f z = ε * (starRingEnd ℂ) (f (1 - (starRingEnd ℂ) z))) (hs : s.re = 1 / 2)
+  (hNonzero : f s ≠ 0) : (logDeriv f s).re = 0
+'PaperADirichletFoundation.logDeriv_re_zero_of_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperADirichletFoundation.paperCompletedL_logDeriv_re_zero {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) {s : ℂ} (hs : s.re = 1 / 2)
+  (hNonzero : PaperADirichletFoundation.paperCompletedL χ s ≠ 0) :
+  (logDeriv (PaperADirichletFoundation.paperCompletedL χ) s).re = 0
+'PaperADirichletFoundation.paperCompletedL_logDeriv_re_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

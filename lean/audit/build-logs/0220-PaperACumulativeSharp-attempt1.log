@@ -1,0 +1,13 @@
+GoldbachAudit.PaperA.cumulativeSharpFromBoundedWindows
+  (hVerification : GoldbachAudit.PaperA.FiniteGoldbachVerification (4 * 10 ^ 18)) {Y : ℝ} (hY : 4 * 10 ^ 18 ≤ Y)
+  (hWindow :
+    ∀ (X : ℝ),
+      2 * 10 ^ 18 ≤ X →
+        2 * X ≤ Y → ↑(GoldbachAudit.PaperA.dyadicExceptions X).card ≤ GoldbachAudit.PaperA.paperCumulativeSharpTerm X) :
+  ∃ J,
+    2 * 10 ^ 18 ≤ GoldbachAudit.PaperA.paperDyadicScale Y J ∧
+      GoldbachAudit.PaperA.paperDyadicScale Y J < 4 * 10 ^ 18 ∧
+        ↑(GoldbachAudit.PaperA.cumulativeExceptions Y).card ≤
+          ∑ j ∈ Finset.range (J + 1),
+            GoldbachAudit.PaperA.paperCumulativeSharpTerm (GoldbachAudit.PaperA.paperDyadicScale Y j)
+'GoldbachAudit.PaperA.cumulativeSharpFromBoundedWindows' depends on axioms: [propext, Classical.choice, Quot.sound]

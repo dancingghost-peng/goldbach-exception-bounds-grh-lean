@@ -1,0 +1,16 @@
+PaperAZetaFoundation.paperZetaZeroWindow_finset_card_le (grh : PrimitiveDirichletGRH) (t : ℝ)
+  (s : Finset PaperAZetaFoundation.PaperZetaZeroIndex) (hs : ∀ p ∈ s, p ∈ PaperAZetaFoundation.paperZetaZeroWindow t) :
+  ↑s.card ≤ 13 / 12 * paperUq 1 t
+'PaperAZetaFoundation.paperZetaZeroWindow_finset_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAZetaFoundation.paperZetaZeroWindow_finite (grh : PrimitiveDirichletGRH) (t : ℝ) :
+  (PaperAZetaFoundation.paperZetaZeroWindow t).Finite
+'PaperAZetaFoundation.paperZetaZeroWindow_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAZetaFoundation.paperZetaZeroWindow_ncard_le (grh : PrimitiveDirichletGRH) (t : ℝ) :
+  ↑(PaperAZetaFoundation.paperZetaZeroWindow t).ncard ≤ 13 / 12 * paperUq 1 t
+'PaperAZetaFoundation.paperZetaZeroWindow_ncard_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAZetaFoundation.paperZetaZeroSampling_le (grh : PrimitiveDirichletGRH) {F : ℝ → ℂ} (hF : ContDiff ℝ 1 F)
+  (hWeighted : Integrable (fun t => paperUq 1 t * (‖F t‖ + ‖deriv F t‖)) volume) :
+  (Summable fun p => ‖F (divisorZeroIndex₀_val p).im‖) ∧
+    ∑' (p : PaperAZetaFoundation.PaperZetaZeroIndex), ‖F (divisorZeroIndex₀_val p).im‖ ≤
+      13 / 24 * ∫ (t : ℝ), paperUq 1 t * (‖F t‖ + ‖deriv F t‖)
+'PaperAZetaFoundation.paperZetaZeroSampling_le' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+GoldbachAudit.PaperA.exists_twistedDirichletHorizontalEdges_tendsto_zero {q : ℕ} [NeZero q]
+  (grh : PrimitiveDirichletGRH) {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1) (hPrimitive : χ.IsPrimitive) :
+  ∃ T,
+    Tendsto T atTop atTop ∧
+      (∀ (n : ℕ), ↑n + 4 < T n) ∧
+        (∀ (n : ℕ) (rho : ℂ), paperCompletedL χ rho = 0 → |rho.im| ≠ T n) ∧
+          ∀ (X B : ℝ),
+            1 ≤ X →
+              Tendsto (fun n => GoldbachAudit.PaperA.twistedDirichletHorizontalEdge χ X B (T n)) atTop (𝓝 0) ∧
+                Tendsto (fun n => GoldbachAudit.PaperA.twistedDirichletHorizontalEdge χ X B (-T n)) atTop (𝓝 0)
+'GoldbachAudit.PaperA.exists_twistedDirichletHorizontalEdges_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

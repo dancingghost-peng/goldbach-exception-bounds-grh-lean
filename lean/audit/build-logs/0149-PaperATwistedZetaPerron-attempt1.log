@@ -1,0 +1,9 @@
+GoldbachAudit.PaperA.paperTwistedWeight_zeta_perron (B : ℝ) {X : ℝ} (hX : 0 < X) :
+  HasSum (fun n => ↑(Λ n) * GoldbachAudit.PaperA.paperTwistedWeight B (↑n / X))
+    (1 / (2 * ↑Real.pi) * ∫ (t : ℝ), GoldbachAudit.PaperA.twistedZetaVerticalIntegrand X B 2 t)
+'GoldbachAudit.PaperA.paperTwistedWeight_zeta_perron' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.twistedZetaVerticalIntegrand_right_integrable (B : ℝ) {X : ℝ} (hX : 0 < X) :
+  Integrable (GoldbachAudit.PaperA.twistedZetaVerticalIntegrand X B 2) volume
+'GoldbachAudit.PaperA.twistedZetaVerticalIntegrand_right_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

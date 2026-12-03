@@ -1,0 +1,2 @@
+'GoldbachAudit.PaperA.paperArcTerm_square_fourier_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperMajorModel_square_fourier_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

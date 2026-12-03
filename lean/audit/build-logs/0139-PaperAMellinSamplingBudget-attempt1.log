@@ -1,0 +1,18 @@
+GoldbachAudit.PaperA.mellin_pair_sampling_integral_le {q : ℕ} [NeZero q] {f h f₁ h₁ : ℝ → ℂ} {D : ℝ} (hD : 0 < D)
+  (hf : Integrable f volume) (hfTwo : MemLp f 2 volume) (hh : Integrable h volume) (hhTwo : MemLp h 2 volume)
+  (hf₁ : Integrable f₁ volume) (hf₁Two : MemLp f₁ 2 volume) (hh₁ : Integrable h₁ volume) (hh₁Two : MemLp h₁ 2 volume)
+  (hDeriv : ∀ (ξ : ℝ), 𝓕 h ξ = ↑(2 * Real.pi * ξ) * Complex.I * 𝓕 f ξ)
+  (hDeriv₁ : ∀ (ξ : ℝ), 𝓕 h₁ ξ = ↑(2 * Real.pi * ξ) * Complex.I * 𝓕 f₁ ξ) (hfBound : ∫ (v : ℝ), ‖f v‖ ^ 2 ≤ 4)
+  (hhBound : ∫ (v : ℝ), ‖h v‖ ^ 2 ≤ 196 * D ^ 2) (hf₁Bound : ∫ (v : ℝ), ‖f₁ v‖ ^ 2 ≤ 4)
+  (hh₁Bound : ∫ (v : ℝ), ‖h₁ v‖ ^ 2 ≤ 225 * D ^ 2) :
+  Integrable
+      (fun t =>
+        PaperADirichletFoundation.paperUq q t *
+          (‖GoldbachAudit.PaperA.mellinFourierTrace f t‖ + ‖GoldbachAudit.PaperA.mellinFourierTrace f₁ t‖))
+      volume ∧
+    13 / 24 *
+        ∫ (t : ℝ),
+          PaperADirichletFoundation.paperUq q t *
+            (‖GoldbachAudit.PaperA.mellinFourierTrace f t‖ + ‖GoldbachAudit.PaperA.mellinFourierTrace f₁ t‖) ≤
+      44 * √D * GoldbachAudit.PaperA.mellinLogBudget q (7 * D)
+'GoldbachAudit.PaperA.mellin_pair_sampling_integral_le' depends on axioms: [propext, Classical.choice, Quot.sound]

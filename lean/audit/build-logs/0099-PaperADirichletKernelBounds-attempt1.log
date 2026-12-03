@@ -1,0 +1,22 @@
+PaperADirichletFoundation.paperCompletedL_logDeriv_re_le_half_Uq {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q}
+  (hχ : χ ≠ 1) (t : ℝ) :
+  (logDeriv (PaperADirichletFoundation.paperCompletedL χ) (2 + ↑t * I)).re ≤ PaperADirichletFoundation.paperUq q t / 2
+'PaperADirichletFoundation.paperCompletedL_logDeriv_re_le_half_Uq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperADirichletFoundation.norm_LFunction_logDeriv_quarter_le_five_Uq {q : ℕ} [NeZero q]
+  (grh : PaperADirichletFoundation.PrimitiveDirichletGRH) {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) (t : ℝ) :
+  ‖logDeriv (DirichletCharacter.LFunction χ) (1 / 4 + ↑t * I)‖ ≤ 5 * PaperADirichletFoundation.paperUq q t
+'PaperADirichletFoundation.norm_LFunction_logDeriv_quarter_le_five_Uq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperADirichletFoundation.paperCompletedL_zeroKernel_le_half_Uq {q : ℕ} [NeZero q]
+  (grh : PaperADirichletFoundation.PrimitiveDirichletGRH) {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) (t : ℝ) :
+  ∑' (p : divisorZeroIndex₀ (fun w => PaperADirichletFoundation.paperCompletedL χ (w + 2)) Set.univ),
+      3 / 2 / ((3 / 2) ^ 2 + (t - (divisorZeroIndex₀_val p).im) ^ 2) ≤
+    PaperADirichletFoundation.paperUq q t / 2
+'PaperADirichletFoundation.paperCompletedL_zeroKernel_le_half_Uq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

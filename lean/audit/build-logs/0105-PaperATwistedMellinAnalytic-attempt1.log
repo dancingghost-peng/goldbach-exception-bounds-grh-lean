@@ -1,0 +1,6 @@
+GoldbachAudit.PaperA.paperTwistedMellin_eq_expIntegral (B : ℝ) (s : ℂ) :
+  GoldbachAudit.PaperA.paperTwistedMellin B s = ∫ (v : ℝ), GoldbachAudit.PaperA.paperTwistedMellinExpIntegrand B s v
+'GoldbachAudit.PaperA.paperTwistedMellin_eq_expIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_analyticAt (B : ℝ) {s : ℂ} (hs : 0 < s.re) :
+  AnalyticAt ℂ (GoldbachAudit.PaperA.paperTwistedMellin B) s
+'GoldbachAudit.PaperA.paperTwistedMellin_analyticAt' depends on axioms: [propext, Classical.choice, Quot.sound]

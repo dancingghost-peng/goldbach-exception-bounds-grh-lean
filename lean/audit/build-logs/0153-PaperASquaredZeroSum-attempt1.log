@@ -1,0 +1,44 @@
+GoldbachAudit.PaperA.shiftedCompletion_order_at (rho : ℂ) :
+  analyticOrderNatAt (fun w => paperZetaCompletion (w + 2)) (rho - 2) = analyticOrderNatAt paperZetaCompletion rho
+'GoldbachAudit.PaperA.shiftedCompletion_order_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.zetaHeightFiber_eq_full_fiber (grh : PrimitiveDirichletGRH) (T : ℝ) {rho : ℂ}
+  (hRho : rho ∈ GoldbachAudit.PaperA.zetaHeightPoints grh T) :
+  {p ∈ GoldbachAudit.PaperA.zetaHeightIndexFinset grh T | GoldbachAudit.PaperA.zetaZeroPoint p = rho} =
+    divisorZeroIndex₀_fiberFinset (fun w => paperZetaCompletion (w + 2)) (rho - 2)
+'GoldbachAudit.PaperA.zetaHeightFiber_eq_full_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.zetaHeightFiber_card (grh : PrimitiveDirichletGRH) (T : ℝ) {rho : ℂ}
+  (hRho : rho ∈ GoldbachAudit.PaperA.zetaHeightPoints grh T) :
+  {p ∈ GoldbachAudit.PaperA.zetaHeightIndexFinset grh T | GoldbachAudit.PaperA.zetaZeroPoint p = rho}.card =
+    analyticOrderNatAt paperZetaCompletion rho
+'GoldbachAudit.PaperA.zetaHeightFiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.zetaHeightMultiplicitySum_eq_indexSum (grh : PrimitiveDirichletGRH) (T : ℝ) (H : ℂ → ℂ) :
+  ∑ rho ∈ GoldbachAudit.PaperA.zetaHeightPoints grh T, ↑(analyticOrderNatAt paperZetaCompletion rho) * H rho =
+    ∑ p ∈ GoldbachAudit.PaperA.zetaHeightIndexFinset grh T, H (GoldbachAudit.PaperA.zetaZeroPoint p)
+'GoldbachAudit.PaperA.zetaHeightMultiplicitySum_eq_indexSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.norm_scaledSquaredMellin_at_zero {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH)
+  (p : PaperZetaZeroIndex) :
+  ‖GoldbachAudit.PaperA.scaledSquaredMellin X (GoldbachAudit.PaperA.zetaZeroPoint p)‖ =
+    √X * ‖GoldbachAudit.PaperA.paperSquaredMellin (GoldbachAudit.PaperA.zetaZeroPoint p)‖
+'GoldbachAudit.PaperA.norm_scaledSquaredMellin_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.scaledSquaredMellin_zero_norm_summable {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH) :
+  Summable fun p => ‖GoldbachAudit.PaperA.scaledSquaredMellin X (GoldbachAudit.PaperA.zetaZeroPoint p)‖
+'GoldbachAudit.PaperA.scaledSquaredMellin_zero_norm_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.scaledSquaredMellin_zero_summable {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH) :
+  Summable fun p => GoldbachAudit.PaperA.scaledSquaredMellin X (GoldbachAudit.PaperA.zetaZeroPoint p)
+'GoldbachAudit.PaperA.scaledSquaredMellin_zero_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.norm_scaledSquaredMellin_zero_tsum_le {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH) :
+  ‖∑' (p : PaperZetaZeroIndex), GoldbachAudit.PaperA.scaledSquaredMellin X (GoldbachAudit.PaperA.zetaZeroPoint p)‖ ≤
+    240 * √X
+'GoldbachAudit.PaperA.norm_scaledSquaredMellin_zero_tsum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.zetaHeightIndexFinset_tendsto_atTop (grh : PrimitiveDirichletGRH) {T : ℕ → ℝ}
+  (hT : Tendsto T atTop atTop) : Tendsto (fun n => GoldbachAudit.PaperA.zetaHeightIndexFinset grh (T n)) atTop atTop
+'GoldbachAudit.PaperA.zetaHeightIndexFinset_tendsto_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.zetaHeightMultiplicitySum_tendsto {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH) {T : ℕ → ℝ}
+  (hT : Tendsto T atTop atTop) :
+  Tendsto
+    (fun n =>
+      ∑ rho ∈ GoldbachAudit.PaperA.zetaHeightPoints grh (T n),
+        ↑(analyticOrderNatAt paperZetaCompletion rho) * GoldbachAudit.PaperA.scaledSquaredMellin X rho)
+    atTop
+    (𝓝 (∑' (p : PaperZetaZeroIndex), GoldbachAudit.PaperA.scaledSquaredMellin X (GoldbachAudit.PaperA.zetaZeroPoint p)))
+'GoldbachAudit.PaperA.zetaHeightMultiplicitySum_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]

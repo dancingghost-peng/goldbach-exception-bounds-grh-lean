@@ -1,0 +1,9 @@
+GoldbachAudit.PaperA.dyadicCountUnderGRH_proved {X : ℝ} (hX : 2 * 10 ^ 18 ≤ X)
+  (grh : GoldbachAudit.PaperA.PrimitiveDirichletGRH) :
+  ↑(GoldbachAudit.PaperA.dyadicExceptions X).card ≤ ⌊841387550000000000 / 183437884010817 * (√X * Real.log X ^ 3)⌋
+'GoldbachAudit.PaperA.dyadicCountUnderGRH_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.cumulativeCountUnderGRH_proved (grh : GoldbachAudit.PaperA.PrimitiveDirichletGRH)
+  (hVerification : GoldbachAudit.PaperA.FiniteGoldbachVerification (4 * 10 ^ 18)) {Y : ℝ} (hY : 1 ≤ Y) :
+  ↑(GoldbachAudit.PaperA.cumulativeExceptions Y).card ≤
+    ⌊(1 + √2) * (841387550000000000 / 183437884010817) * (√Y * Real.log Y ^ 3)⌋
+'GoldbachAudit.PaperA.cumulativeCountUnderGRH_proved' depends on axioms: [propext, Classical.choice, Quot.sound]

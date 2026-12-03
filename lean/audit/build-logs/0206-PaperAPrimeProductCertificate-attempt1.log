@@ -1,0 +1,12 @@
+PaperAPrimeProductCertificate.rational_primeProduct_through_101_gt :
+  33 / 50 < ∏ p ∈ Nat.primesLE 101 with p ≠ 2, (1 - 1 / (↑p - 1) ^ 2)
+'PaperAPrimeProductCertificate.rational_primeProduct_through_101_gt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperAPrimeProductCertificate.primeProduct_through_101_gt :
+  33 / 50 < ∏ p ∈ Nat.primesLE 101 with p ≠ 2, (1 - 1 / (↑p - 1) ^ 2)
+'PaperAPrimeProductCertificate.primeProduct_through_101_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAPrimeProductCertificate.singular_budget_gt_thirteen_twentieths : 13 / 20 < 33 / 50 * (99 / 100) - 1 / 500
+'PaperAPrimeProductCertificate.singular_budget_gt_thirteen_twentieths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

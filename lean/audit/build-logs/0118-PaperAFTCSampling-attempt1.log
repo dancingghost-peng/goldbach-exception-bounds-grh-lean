@@ -1,0 +1,15 @@
+PaperAFTCSampling.norm_apply_le_half_unit_integral {F : ℝ → ℂ} (hF : ContDiff ℝ 1 F) (c : ℝ) :
+  ‖F c‖ ≤ 1 / 2 * ∫ (u : ℝ) in c - 1..c + 1, ‖F u‖ + ‖deriv F u‖
+'PaperAFTCSampling.norm_apply_le_half_unit_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAFTCSampling.sampled_norm_sum_le_of_overlap.{u_1} {iota : Type u_1} (gamma : iota → ℝ) (M : ℝ → ℝ) {F : ℝ → ℂ}
+  (hF : ContDiff ℝ 1 F) (hOverlap : ∀ (t : ℝ) (s : Finset iota), (∀ i ∈ s, |t - gamma i| ≤ 1) → ↑s.card ≤ M t)
+  (hWeighted : Integrable (fun t => M t * (‖F t‖ + ‖deriv F t‖)) volume) :
+  (Summable fun i => ‖F (gamma i)‖) ∧ ∑' (i : iota), ‖F (gamma i)‖ ≤ 1 / 2 * ∫ (t : ℝ), M t * (‖F t‖ + ‖deriv F t‖)
+'PaperAFTCSampling.sampled_norm_sum_le_of_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAFTCSampling.paperZeroSampling_le {q : ℕ} [NeZero q] (grh : PaperADirichletFoundation.PrimitiveDirichletGRH)
+  {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1) (hPrimitive : χ.IsPrimitive) {F : ℝ → ℂ} (hF : ContDiff ℝ 1 F)
+  (hWeighted : Integrable (fun t => PaperADirichletFoundation.paperUq q t * (‖F t‖ + ‖deriv F t‖)) volume) :
+  (Summable fun p => ‖F (Complex.Hadamard.divisorZeroIndex₀_val p).im‖) ∧
+    ∑' (p : PaperADirichletFoundation.PaperZeroIndex χ), ‖F (Complex.Hadamard.divisorZeroIndex₀_val p).im‖ ≤
+      13 / 24 * ∫ (t : ℝ), PaperADirichletFoundation.paperUq q t * (‖F t‖ + ‖deriv F t‖)
+'PaperAFTCSampling.paperZeroSampling_le' depends on axioms: [propext, Classical.choice, Quot.sound]

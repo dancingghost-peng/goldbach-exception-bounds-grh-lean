@@ -1,0 +1,12 @@
+PaperARectangleResidues.rectangleBoundary_eq_realBoundary (f : ℂ → ℂ) (z w : ℂ) :
+  rectangleBoundary f z w = realBoundary f z.re w.re z.im w.im
+'PaperARectangleResidues.rectangleBoundary_eq_realBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperARectangleResidues.realBoundary_centered_pole (rho : ℂ) {r : ℝ} (hr : 0 < r) :
+  realBoundary (fun s => (s - rho)⁻¹) (rho.re - r) (rho.re + r) (rho.im - r) (rho.im + r) = 2 * ↑Real.pi * I
+'PaperARectangleResidues.realBoundary_centered_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperARectangleResidues.realBoundary_pole_integral (rho : ℂ) (a b c d : ℝ) (ha : a < rho.re) (hb : rho.re < b)
+  (hc : c < rho.im) (hd : rho.im < d) : realBoundary (fun s => (s - rho)⁻¹) a b c d = 2 * ↑Real.pi * I
+'PaperARectangleResidues.realBoundary_pole_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperARectangleResidues.rectangleBoundary_pole_integral (rho z w : ℂ) (ha : z.re < rho.re) (hb : rho.re < w.re)
+  (hc : z.im < rho.im) (hd : rho.im < w.im) : rectangleBoundary (fun s => (s - rho)⁻¹) z w = 2 * ↑Real.pi * I
+'PaperARectangleResidues.rectangleBoundary_pole_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

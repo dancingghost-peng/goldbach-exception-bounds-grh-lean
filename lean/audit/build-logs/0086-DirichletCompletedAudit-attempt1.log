@@ -1,0 +1,28 @@
+def PaperADirichletFoundation.CompletionGrowth : {q : ℕ} → [NeZero q] → DirichletCharacter ℂ q → Prop :=
+fun {q} [NeZero q] χ =>
+  ∀ (ε : ℝ),
+    0 < ε → ∃ C > 0, ∀ (z : ℂ), ‖PaperADirichletFoundation.paperCompletedL χ z‖ ≤ Real.exp (C * (1 + ‖z‖) ^ (1 + ε))
+PaperADirichletFoundation.paperCompletedL_differentiable {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1) :
+  Differentiable ℂ (PaperADirichletFoundation.paperCompletedL χ)
+'PaperADirichletFoundation.paperCompletedL_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperADirichletFoundation.paperCompletedL_two_ne_zero {q : ℕ} [NeZero q] (χ : DirichletCharacter ℂ q) :
+  PaperADirichletFoundation.paperCompletedL χ 2 ≠ 0
+'PaperADirichletFoundation.paperCompletedL_two_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperADirichletFoundation.paperCompletedL_factorization_of_growth {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q}
+  (hχ : χ ≠ 1) (hGrowth : PaperADirichletFoundation.CompletionGrowth χ) :
+  ∃ P,
+    P.degree ≤ 1 ∧
+      ∀ (z : ℂ),
+        PaperADirichletFoundation.paperCompletedL χ z =
+          Complex.exp (Polynomial.eval (z - 2) P) *
+            Complex.Hadamard.divisorCanonicalProduct 1 (fun w => PaperADirichletFoundation.paperCompletedL χ (w + 2))
+              Set.univ (z - 2)
+'PaperADirichletFoundation.paperCompletedL_factorization_of_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperADirichletFoundation.paperCompletedL_zeros_summable_of_growth {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q}
+  (hχ : χ ≠ 1) (hGrowth : PaperADirichletFoundation.CompletionGrowth χ) :
+  Summable fun p => ‖Complex.Hadamard.divisorZeroIndex₀_val p‖⁻¹ ^ 2
+'PaperADirichletFoundation.paperCompletedL_zeros_summable_of_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

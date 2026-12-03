@@ -1,0 +1,40 @@
+GoldbachAudit.PaperA.paperTwistedMellin_actual_weighted_sampling_integral {q : ℕ} [NeZero q] {sigma : ℝ}
+  (hs0 : 1 / 4 ≤ sigma) (hs1 : sigma ≤ 1 / 2) (B : ℝ) :
+  Integrable
+      (fun t =>
+        paperUq q t *
+          (‖GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I)‖ +
+            ‖deriv (fun t => GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I)) t‖))
+      volume ∧
+    13 / 24 *
+        ∫ (t : ℝ),
+          paperUq q t *
+            (‖GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I)‖ +
+              ‖deriv (fun t => GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I)) t‖) ≤
+      44 * √(1 + |B|) * GoldbachAudit.PaperA.mellinLogBudget q (7 * (1 + |B|))
+'GoldbachAudit.PaperA.paperTwistedMellin_actual_weighted_sampling_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_actual_vertical_budget {q : ℕ} [NeZero q] {sigma : ℝ} (hs0 : 1 / 4 ≤ sigma)
+  (hs1 : sigma ≤ 1 / 2) (B : ℝ) :
+  Integrable (fun t => paperUq q t * ‖GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I)‖) volume ∧
+    5 / (2 * Real.pi) * ∫ (t : ℝ), paperUq q t * ‖GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I)‖ ≤
+      32 * √(1 + |B|) * GoldbachAudit.PaperA.mellinLogBudget q (7 * (1 + |B|))
+'GoldbachAudit.PaperA.paperTwistedMellin_actual_vertical_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_nonprincipal_zero_sum_le44 {q : ℕ} [NeZero q] (grh : PrimitiveDirichletGRH)
+  {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1) (hPrimitive : χ.IsPrimitive) (B : ℝ) :
+  (Summable fun p => ‖GoldbachAudit.PaperA.paperTwistedMellin B (GoldbachAudit.PaperA.dirichletZeroPoint χ p)‖) ∧
+    ∑' (p : PaperZeroIndex χ),
+        ‖GoldbachAudit.PaperA.paperTwistedMellin B (GoldbachAudit.PaperA.dirichletZeroPoint χ p)‖ ≤
+      44 * √(1 + |B|) * GoldbachAudit.PaperA.mellinLogBudget q (7 * (1 + |B|))
+'GoldbachAudit.PaperA.paperTwistedMellin_nonprincipal_zero_sum_le44' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_zeta_zero_sum_le44 (grh : PrimitiveDirichletGRH) (B : ℝ) :
+  (Summable fun p => ‖GoldbachAudit.PaperA.paperTwistedMellin B (divisorZeroIndex₀_val p + 2)‖) ∧
+    ∑' (p : PaperAZetaFoundation.PaperZetaZeroIndex),
+        ‖GoldbachAudit.PaperA.paperTwistedMellin B (divisorZeroIndex₀_val p + 2)‖ ≤
+      44 * √(1 + |B|) * GoldbachAudit.PaperA.mellinLogBudget 1 (7 * (1 + |B|))
+'GoldbachAudit.PaperA.paperTwistedMellin_zeta_zero_sum_le44' depends on axioms: [propext, Classical.choice, Quot.sound]

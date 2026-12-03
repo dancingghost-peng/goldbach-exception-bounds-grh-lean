@@ -1,0 +1,18 @@
+GoldbachAudit.PaperA.scaledTwistedMellin_nonprincipal_zero_norm_bound {q : ℕ} [NeZero q] {X : ℝ} (hX : 0 < X)
+  (grh : PrimitiveDirichletGRH) {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1) (hPrimitive : χ.IsPrimitive) (B : ℝ) :
+  (Summable fun p => ‖GoldbachAudit.PaperA.scaledTwistedMellin X B (GoldbachAudit.PaperA.dirichletZeroPoint χ p)‖) ∧
+    ∑' (p : PaperZeroIndex χ),
+        ‖GoldbachAudit.PaperA.scaledTwistedMellin X B (GoldbachAudit.PaperA.dirichletZeroPoint χ p)‖ ≤
+      44 * √(X * (1 + |B|)) * GoldbachAudit.PaperA.mellinLogBudget q (7 * (1 + |B|))
+'GoldbachAudit.PaperA.scaledTwistedMellin_nonprincipal_zero_norm_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.scaledTwistedMellin_zeta_zero_norm_bound {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH)
+  (B : ℝ) :
+  (Summable fun p => ‖GoldbachAudit.PaperA.scaledTwistedMellin X B (divisorZeroIndex₀_val p + 2)‖) ∧
+    ∑' (p : PaperAZetaFoundation.PaperZetaZeroIndex),
+        ‖GoldbachAudit.PaperA.scaledTwistedMellin X B (divisorZeroIndex₀_val p + 2)‖ ≤
+      44 * √(X * (1 + |B|)) * GoldbachAudit.PaperA.mellinLogBudget 1 (7 * (1 + |B|))
+'GoldbachAudit.PaperA.scaledTwistedMellin_zeta_zero_norm_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

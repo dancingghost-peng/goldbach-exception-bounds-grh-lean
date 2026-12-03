@@ -1,0 +1,33 @@
+'PaperAZetaFoundation.paperZetaCompletion_ne_zero_of_one_le_re' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_ne_zero_of_re_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_zero_in_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_zero_re_eq_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_logDeriv_re_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_order_at_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_centered_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_hasSum_logDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_zeroKernel_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_logDeriv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAZetaFoundation.norm_reciprocal_le_of_abs_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAZetaFoundation.norm_riemannZeta_logDeriv_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_logDeriv_re_le_half_U' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_zeroKernel_le_half_U' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperAZetaFoundation.paperZetaCompletion_logDeriv_difference_le_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PaperAZetaFoundation.norm_riemannZeta_logDeriv_quarter_le_five_U' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

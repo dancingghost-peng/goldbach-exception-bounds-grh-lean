@@ -1,0 +1,15 @@
+PaperADirichletFoundation.zeroKernel_hasSum_of_logDerivExpansion.{u_1} {iota : Type u_1} {f : ℂ → ℂ}
+  (hf : Differentiable ℂ f) (hNot : ∃ z, f z ≠ 0) (rho : iota → ℂ) (hRho : ∀ (i : iota), (rho i).re = 1 / 2)
+  (hExpansion : ∃ B, ∀ (z : ℂ), f z ≠ 0 → HasSum (fun i => 1 / (z - rho i) + 1 / (rho i - 2)) (logDeriv f z - B))
+  (hCritical : ∀ (u : ℝ), f (1 / 2 + ↑u * I) ≠ 0 → (logDeriv f (1 / 2 + ↑u * I)).re = 0) (t : ℝ)
+  (hTarget : f (2 + ↑t * I) ≠ 0) :
+  HasSum (fun i => 3 / 2 / ((3 / 2) ^ 2 + (t - (rho i).im) ^ 2)) (logDeriv f (2 + ↑t * I)).re
+'PaperADirichletFoundation.zeroKernel_hasSum_of_logDerivExpansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperADirichletFoundation.paperCompletedL_zeroKernel_hasSum {q : ℕ} [NeZero q]
+  (grh : PaperADirichletFoundation.PrimitiveDirichletGRH) {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) (t : ℝ) :
+  HasSum (fun p => 3 / 2 / ((3 / 2) ^ 2 + (t - (Hadamard.divisorZeroIndex₀_val p).im) ^ 2))
+    (logDeriv (PaperADirichletFoundation.paperCompletedL χ) (2 + ↑t * I)).re
+'PaperADirichletFoundation.paperCompletedL_zeroKernel_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]

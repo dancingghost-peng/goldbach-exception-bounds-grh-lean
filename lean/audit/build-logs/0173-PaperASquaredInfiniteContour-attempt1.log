@@ -1,0 +1,36 @@
+GoldbachAudit.PaperA.squaredRightIntegrand_eq_tsum {X : ℝ} (_hX : 0 < X) (t : ℝ) :
+  GoldbachAudit.PaperA.squaredRightIntegrand X t = ∑' (n : ℕ), GoldbachAudit.PaperA.squaredPerronTerm X n t
+'GoldbachAudit.PaperA.squaredRightIntegrand_eq_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.squaredRightIntegrand_continuous {X : ℝ} (hX : 0 < X) :
+  Continuous (GoldbachAudit.PaperA.squaredRightIntegrand X)
+'GoldbachAudit.PaperA.squaredRightIntegrand_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.squaredRightIntegrand_integrable {X : ℝ} (hX : 0 < X) :
+  Integrable (GoldbachAudit.PaperA.squaredRightIntegrand X) volume
+'GoldbachAudit.PaperA.squaredRightIntegrand_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.squaredRightIntegrand_perron {X : ℝ} (hX : 0 < X) :
+  HasSum (fun n => ↑(Λ n) * GoldbachAudit.PaperA.paperSquaredWeight (↑n / X))
+    (1 / (2 * ↑Real.pi) * ∫ (t : ℝ), GoldbachAudit.PaperA.squaredRightIntegrand X t)
+'GoldbachAudit.PaperA.squaredRightIntegrand_perron' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.squaredVerticalIntegrals_tendsto {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH) {T : ℕ → ℝ}
+  (hT : Tendsto T atTop atTop) :
+  Tendsto (fun n => ∫ (t : ℝ) in -T n..T n, GoldbachAudit.PaperA.squaredRightIntegrand X t) atTop
+      (𝓝 (∫ (t : ℝ), GoldbachAudit.PaperA.squaredRightIntegrand X t)) ∧
+    Tendsto (fun n => ∫ (t : ℝ) in -T n..T n, GoldbachAudit.PaperA.squaredLeftIntegrand X t) atTop
+      (𝓝 (∫ (t : ℝ), GoldbachAudit.PaperA.squaredLeftIntegrand X t))
+'GoldbachAudit.PaperA.squaredVerticalIntegrals_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.squaredContour_infinite_of_horizontal_tendsto {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH)
+  {T : ℕ → ℝ} (hT : Tendsto T atTop atTop) (hTpos : ∀ (n : ℕ), 0 < T n)
+  (hAvoid : ∀ (n : ℕ) (rho : ℂ), paperZetaCompletion rho = 0 → |rho.im| ≠ T n)
+  (hBottom :
+    Tendsto (fun n => ∫ (sigma : ℝ) in 1 / 4..2, GoldbachAudit.PaperA.squaredContourIntegrand X (↑sigma + -↑(T n) * I))
+      atTop (𝓝 0))
+  (hTop :
+    Tendsto (fun n => ∫ (sigma : ℝ) in 1 / 4..2, GoldbachAudit.PaperA.squaredContourIntegrand X (↑sigma + ↑(T n) * I))
+      atTop (𝓝 0)) :
+  1 / (2 * ↑Real.pi) * ∫ (t : ℝ), GoldbachAudit.PaperA.squaredRightIntegrand X t =
+    13 / 6 * ↑X -
+        ∑' (p : PaperZetaZeroIndex), GoldbachAudit.PaperA.scaledSquaredMellin X (GoldbachAudit.PaperA.zetaZeroPoint p) +
+      GoldbachAudit.PaperA.squaredLeftRemainder X
+'GoldbachAudit.PaperA.squaredContour_infinite_of_horizontal_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,5 @@
+GoldbachAudit.PaperA.mellin_sampling_coefficient_lt :
+  13 / 24 * (21 / 10) * √(14 * Real.pi) * (√8 + √(4 + 225 / 49)) < 44
+'GoldbachAudit.PaperA.mellin_sampling_coefficient_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.mellin_vertical_coefficient_lt : 5 / (2 * Real.pi) * (21 / 10) * √(14 * Real.pi) * √8 < 32
+'GoldbachAudit.PaperA.mellin_vertical_coefficient_lt' depends on axioms: [propext, Classical.choice, Quot.sound]

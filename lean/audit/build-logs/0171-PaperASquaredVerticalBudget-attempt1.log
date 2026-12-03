@@ -1,0 +1,12 @@
+GoldbachAudit.PaperA.norm_squaredLeftIntegrand_le {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH) (t : ℝ) :
+  ‖GoldbachAudit.PaperA.squaredLeftIntegrand X t‖ ≤ 400 * X ^ (1 / 4) * ((10 + Real.log (4 + |t|)) / (1 + t ^ 2))
+'GoldbachAudit.PaperA.norm_squaredLeftIntegrand_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.squaredLeftIntegrand_continuous {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH) :
+  Continuous (GoldbachAudit.PaperA.squaredLeftIntegrand X)
+'GoldbachAudit.PaperA.squaredLeftIntegrand_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.squaredLeftIntegrand_integrable {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH) :
+  Integrable (GoldbachAudit.PaperA.squaredLeftIntegrand X) volume
+'GoldbachAudit.PaperA.squaredLeftIntegrand_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.norm_squaredLeftRemainder_le {X : ℝ} (hX : 0 < X) (grh : PrimitiveDirichletGRH) :
+  ‖GoldbachAudit.PaperA.squaredLeftRemainder X‖ ≤ 3000 * X ^ (1 / 4)
+'GoldbachAudit.PaperA.norm_squaredLeftRemainder_le' depends on axioms: [propext, Classical.choice, Quot.sound]

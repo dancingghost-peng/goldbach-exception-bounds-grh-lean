@@ -1,0 +1,15 @@
+GoldbachAudit.PaperA.paper_totient_divisor_identity (n : ℕ) : ↑n / ↑(φ n) = ∑ d ∈ n.divisors, ↑(μ d) ^ 2 / ↑(φ d)
+'GoldbachAudit.PaperA.paper_totient_divisor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperTotientKernelAF_sum_le_exp_one (H : ℕ) :
+  ∑ n ∈ Icc 1 H, GoldbachAudit.PaperA.paperTotientKernelAF n ≤ Real.exp 1
+'GoldbachAudit.PaperA.paperTotientKernelAF_sum_le_exp_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paper_sum_totient_ratio_le_exp_one (H : ℕ) : ∑ n ∈ Icc 1 H, ↑n / ↑(φ n) ≤ Real.exp 1 * ↑H
+'GoldbachAudit.PaperA.paper_sum_totient_ratio_le_exp_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paper_sum_cube_div_totient_le_exp_one (H : ℕ) :
+  ∑ n ∈ Icc 1 H, ↑n ^ 3 / ↑(φ n) ≤ Real.exp 1 * ↑H ^ 3
+'GoldbachAudit.PaperA.paper_sum_cube_div_totient_le_exp_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paper_sum_reciprocal_totient_le_exp_one (H : ℕ) :
+  ∑ n ∈ Icc 1 H, 1 / ↑(φ n) ≤ Real.exp 1 * (1 + Real.log ↑H)
+'GoldbachAudit.PaperA.paper_sum_reciprocal_totient_le_exp_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

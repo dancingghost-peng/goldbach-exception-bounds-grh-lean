@@ -1,0 +1,3 @@
+'GoldbachAudit.PaperA.paperArcCoordinate_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperArcTerm_square_integral_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperMajorModel_square_integral_le_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

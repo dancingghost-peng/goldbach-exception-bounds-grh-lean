@@ -1,0 +1,3 @@
+GoldbachAudit.PaperA.primitive_error_normalization {X : ℝ} (hX : 0 < X) (D b : ℝ) :
+  44 * √(X * D) * b + 32 * X ^ (1 / 4) * √D * b = (44 + 32 * X ^ (-1 / 4)) * √(X * D) * b
+'GoldbachAudit.PaperA.primitive_error_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]

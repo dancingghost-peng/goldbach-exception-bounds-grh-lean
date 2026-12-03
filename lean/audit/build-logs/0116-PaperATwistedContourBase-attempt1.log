@@ -1,0 +1,3 @@
+GoldbachAudit.PaperA.scaledTwistedMellin_analyticAt {X : ℝ} (hX : 0 < X) (B : ℝ) {s : ℂ} (hs : 0 < s.re) :
+  AnalyticAt ℂ (GoldbachAudit.PaperA.scaledTwistedMellin X B) s
+'GoldbachAudit.PaperA.scaledTwistedMellin_analyticAt' depends on axioms: [propext, Classical.choice, Quot.sound]

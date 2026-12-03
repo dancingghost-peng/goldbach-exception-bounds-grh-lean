@@ -1,0 +1,4 @@
+GoldbachAudit.PaperA.mellinCauchyWeight_integral_le {q : ℕ} [NeZero q] {T : ℝ} (hT : 0 < T) :
+  ∫ (t : ℝ), PaperADirichletFoundation.paperUq q t ^ 2 / (1 + (t / T) ^ 2) ≤
+    441 / 100 * T * GoldbachAudit.PaperA.mellinLogBudget q T ^ 2
+'GoldbachAudit.PaperA.mellinCauchyWeight_integral_le' depends on axioms: [propext, Classical.choice, Quot.sound]

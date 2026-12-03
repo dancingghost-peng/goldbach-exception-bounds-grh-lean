@@ -1,0 +1,63 @@
+-- Generated runner imports are prepended by scripts/audit.py.
+open Lean Elab Command Meta
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 200000
+
+elab "#export_paper_a_audit" : command => do
+  let env ← getEnv
+  let modules : Array Name := @@MODULE_NAMES@@
+  let mut names : Array Name := #[]
+  for (name, info) in env.constants.toList do
+    if isPrivateName name then continue
+    let .thmInfo _ := info | continue
+    let some index := env.getModuleIdxFor? name | continue
+    let moduleName := env.header.moduleNames[index]!
+    if modules.contains moduleName then names := names.push name
+  names := names.qsort Name.lt
+  let mut records : Array Json := #[]
+  for name in names do
+    let info ← getConstInfo name
+    let some index := env.getModuleIdxFor? name | throwError "Missing defining module for {name}"
+    let moduleName := env.header.moduleNames[index]!
+    let axioms ← collectAxioms name
+    let typeRecord ← liftTermElabM do
+      let prettyType ← withOptions (fun o =>
+          ((o.setBool `pp.fullNames true).set `pp.maxDepth (1000000 : Nat)).set `pp.maxSteps (100000000 : Nat)) do
+        return (← ppExpr info.type).pretty 120
+      let fullType ← withOptions (fun o =>
+          (((o.setBool `pp.all true).setBool `pp.fullNames true).set `pp.maxDepth (1000000 : Nat)).set `pp.maxSteps (100000000 : Nat)) do
+        return (← ppExpr info.type).pretty 120
+      forallTelescope info.type fun binders result => do
+        let mut domains : Array Json := #[]
+        for binder in binders do
+          let declaration ← binder.fvarId!.getDecl
+          let domain ← withOptions (fun o =>
+              ((o.setBool `pp.fullNames true).set `pp.maxDepth (1000000 : Nat)).set `pp.maxSteps (100000000 : Nat)) do
+            return (← ppExpr declaration.type).pretty 120
+          let proposition ← isProp declaration.type
+          domains := domains.push <| Json.mkObj [
+            ("name", .str declaration.userName.toString),
+            ("binder_info", .str (reprStr declaration.binderInfo)),
+            ("is_proposition", .bool proposition),
+            ("type", .str domain),
+            ("type_constants", .arr (declaration.type.getUsedConstants.map (fun n => .str n.toString)))]
+        let resultType ← withOptions (fun o => o.setBool `pp.fullNames true) do
+          return (← ppExpr result).pretty 120
+        return Json.mkObj [
+          ("pretty_type", .str prettyType), ("full_type", .str fullType),
+          ("binders", .arr domains), ("result_type", .str resultType)]
+    records := records.push <| Json.mkObj [
+      ("name", .str name.toString), ("module", .str moduleName.toString),
+      ("level_parameters", .arr (info.levelParams.toArray.map (fun n => .str n.toString))),
+      ("type", typeRecord), ("axioms", .arr (axioms.map (fun n => .str n.toString)))]
+    -- Execute the actual Lean commands for every discovered public theorem.
+    elabCommand (← `(command| #check $(mkIdent name)))
+    elabCommand (← `(command| #print axioms $(mkIdent name)))
+  if records.isEmpty then throwError "No public theorems discovered; audit is incomplete"
+  let output := Json.mkObj [
+    ("discovery", .str "Lean environment thmInfo, defining module, private-name exclusion"),
+    ("theorem_count", toJson records.size), ("declarations", .arr records)]
+  IO.FS.writeFile @@OUTPUT_PATH@@ (output.pretty ++ "\n")
+
+#export_paper_a_audit

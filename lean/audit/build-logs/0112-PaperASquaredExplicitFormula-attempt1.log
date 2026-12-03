@@ -1,0 +1,74 @@
+GoldbachAudit.PaperA.paperSquaredMellin_differentiableAt {s : ℂ} (hs : 0 < s.re) :
+  DifferentiableAt ℂ GoldbachAudit.PaperA.paperSquaredMellin s
+'GoldbachAudit.PaperA.paperSquaredMellin_differentiableAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperSquaredMellin_analyticAt {s : ℂ} (hs : 0 < s.re) :
+  AnalyticAt ℂ GoldbachAudit.PaperA.paperSquaredMellin s
+'GoldbachAudit.PaperA.paperSquaredMellin_analyticAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.scaledSquaredMellin_analyticAt {X : ℝ} (hX : 0 < X) {s : ℂ} (hs : 0 < s.re) :
+  AnalyticAt ℂ (GoldbachAudit.PaperA.scaledSquaredMellin X) s
+'GoldbachAudit.PaperA.scaledSquaredMellin_analyticAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.entire_analyticOrder_ne_top {f : ℂ → ℂ} (hf : Differentiable ℂ f) (hNot : ∃ z, f z ≠ 0) (rho : ℂ) :
+  analyticOrderAt f rho ≠ ⊤
+'GoldbachAudit.PaperA.entire_analyticOrder_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.entire_logDeriv_principal_part {f : ℂ → ℂ} (hf : Differentiable ℂ f) (hNot : ∃ z, f z ≠ 0)
+  (rho : ℂ) :
+  ∃ g, AnalyticAt ℂ g rho ∧ ∀ᶠ (z : ℂ) in 𝓝[≠] rho, logDeriv f z = ↑(analyticOrderNatAt f rho) / (z - rho) + g z
+'GoldbachAudit.PaperA.entire_logDeriv_principal_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.analyticAt_dslope {H : ℂ → ℂ} {rho : ℂ} (hH : AnalyticAt ℂ H rho) : AnalyticAt ℂ (dslope H rho) rho
+'GoldbachAudit.PaperA.analyticAt_dslope' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.weighted_entire_logDeriv_principal_part {f H : ℂ → ℂ} (hf : Differentiable ℂ f)
+  (hNot : ∃ z, f z ≠ 0) (rho : ℂ) (hH : AnalyticAt ℂ H rho) :
+  ∃ g,
+    AnalyticAt ℂ g rho ∧
+      ∀ᶠ (z : ℂ) in 𝓝[≠] rho, -logDeriv f z * H z = -(↑(analyticOrderNatAt f rho) * H rho) / (z - rho) + g z
+'GoldbachAudit.PaperA.weighted_entire_logDeriv_principal_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.squaredMellin_completedZeta_principal_part {X : ℝ} (hX : 0 < X)
+  (grh : PaperADirichletFoundation.PrimitiveDirichletGRH) {rho : ℂ}
+  (hZero : PaperAZetaFoundation.paperZetaCompletion rho = 0) :
+  ∃ g,
+    AnalyticAt ℂ g rho ∧
+      ∀ᶠ (z : ℂ) in 𝓝[≠] rho,
+        -logDeriv PaperAZetaFoundation.paperZetaCompletion z * GoldbachAudit.PaperA.scaledSquaredMellin X z =
+          -(↑(analyticOrderNatAt PaperAZetaFoundation.paperZetaCompletion rho) *
+                  GoldbachAudit.PaperA.scaledSquaredMellin X rho) /
+              (z - rho) +
+            g z
+'GoldbachAudit.PaperA.squaredMellin_completedZeta_principal_part' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.zetaTimesSMinusOne_nontrivial : ∃ z, z.zetaTimesSMinusOne_entire ≠ 0
+'GoldbachAudit.PaperA.zetaTimesSMinusOne_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.entire_eventually_ne_zero {f : ℂ → ℂ} (hf : Differentiable ℂ f) (hNot : ∃ z, f z ≠ 0) (rho : ℂ) :
+  ∀ᶠ (z : ℂ) in 𝓝[≠] rho, f z ≠ 0
+'GoldbachAudit.PaperA.entire_eventually_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.zetaTimesSMinusOne_logDeriv_eq {s : ℂ} (hs1 : s ≠ 1) (hZeta : riemannZeta s ≠ 0) :
+  logDeriv zetaTimesSMinusOne_entire s = 1 / (s - 1) + logDeriv riemannZeta s
+'GoldbachAudit.PaperA.zetaTimesSMinusOne_logDeriv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.GammaR_analyticAt_of_re_pos {s : ℂ} (hs : 0 < s.re) : AnalyticAt ℂ Gammaℝ s
+'GoldbachAudit.PaperA.GammaR_analyticAt_of_re_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.zetaTimesSMinusOne_order_eq_completion {rho : ℂ} (h0 : 0 < rho.re) (h1 : rho.re < 1) :
+  analyticOrderNatAt zetaTimesSMinusOne_entire rho = analyticOrderNatAt PaperAZetaFoundation.paperZetaCompletion rho
+'GoldbachAudit.PaperA.zetaTimesSMinusOne_order_eq_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.squaredMellin_zeta_zero_principal_part {X : ℝ} (hX : 0 < X) {rho : ℂ}
+  (hZero : PaperAZetaFoundation.paperZetaCompletion rho = 0) :
+  ∃ g,
+    AnalyticAt ℂ g rho ∧
+      ∀ᶠ (z : ℂ) in 𝓝[≠] rho,
+        -logDeriv riemannZeta z * GoldbachAudit.PaperA.scaledSquaredMellin X z =
+          -(↑(analyticOrderNatAt PaperAZetaFoundation.paperZetaCompletion rho) *
+                  GoldbachAudit.PaperA.scaledSquaredMellin X rho) /
+              (z - rho) +
+            g z
+'GoldbachAudit.PaperA.squaredMellin_zeta_zero_principal_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperSquaredMellin_one : GoldbachAudit.PaperA.paperSquaredMellin 1 = 13 / 6
+'GoldbachAudit.PaperA.paperSquaredMellin_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.scaledSquaredMellin_one (X : ℝ) : GoldbachAudit.PaperA.scaledSquaredMellin X 1 = 13 / 6 * ↑X
+'GoldbachAudit.PaperA.scaledSquaredMellin_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.squaredMellin_zeta_pole_principal_part {X : ℝ} (hX : 0 < X) :
+  ∃ g,
+    AnalyticAt ℂ g 1 ∧
+      ∀ᶠ (z : ℂ) in 𝓝[≠] 1,
+        -logDeriv riemannZeta z * GoldbachAudit.PaperA.scaledSquaredMellin X z = 13 / 6 * ↑X / (z - 1) + g z
+'GoldbachAudit.PaperA.squaredMellin_zeta_pole_principal_part' depends on axioms: [propext, Classical.choice, Quot.sound]

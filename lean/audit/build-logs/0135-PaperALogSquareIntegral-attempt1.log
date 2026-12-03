@@ -1,0 +1,8 @@
+PaperALogSquareIntegral.lean:32:4: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PaperALogSquareIntegral.lean:32:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+GoldbachAudit.PaperA.logSquare_integral_lt_nine : ∫ (t : ℝ), log (1 + |t|) ^ 2 / (1 + t ^ 2) < 9
+'GoldbachAudit.PaperA.logSquare_integral_lt_nine' depends on axioms: [propext, Classical.choice, Quot.sound]

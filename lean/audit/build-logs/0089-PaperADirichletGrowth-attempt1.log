@@ -1,0 +1,19 @@
+PaperADirichletFoundation.paperCompletedL_growth {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) : PaperADirichletFoundation.CompletionGrowth χ
+'PaperADirichletFoundation.paperCompletedL_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperADirichletFoundation.paperCompletedL_order_one {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) : Complex.Hadamard.EntireOfOrderAtMost 1 (PaperADirichletFoundation.paperCompletedL χ)
+'PaperADirichletFoundation.paperCompletedL_order_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperADirichletFoundation.paperCompletedL_factorization {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) :
+  ∃ P,
+    P.degree ≤ 1 ∧
+      ∀ (z : ℂ),
+        PaperADirichletFoundation.paperCompletedL χ z =
+          Complex.exp (Polynomial.eval (z - 2) P) *
+            Complex.Hadamard.divisorCanonicalProduct 1 (fun w => PaperADirichletFoundation.paperCompletedL χ (w + 2))
+              Set.univ (z - 2)
+'PaperADirichletFoundation.paperCompletedL_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperADirichletFoundation.paperCompletedL_zeros_summable {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) : Summable fun p => ‖Complex.Hadamard.divisorZeroIndex₀_val p‖⁻¹ ^ 2
+'PaperADirichletFoundation.paperCompletedL_zeros_summable' depends on axioms: [propext, Classical.choice, Quot.sound]

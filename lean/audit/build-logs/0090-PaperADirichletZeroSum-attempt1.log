@@ -1,0 +1,18 @@
+PaperADirichletFoundation.paperCompletedL_hasSum_logDeriv_of_growth {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q}
+  (hχ : χ ≠ 1) (hGrowth : PaperADirichletFoundation.CompletionGrowth χ) :
+  ∃ B,
+    ∀ (z : ℂ),
+      PaperADirichletFoundation.paperCompletedL χ z ≠ 0 →
+        HasSum (fun p => 1 / (z - (divisorZeroIndex₀_val p + 2)) + 1 / divisorZeroIndex₀_val p)
+          (logDeriv (PaperADirichletFoundation.paperCompletedL χ) z - B)
+'PaperADirichletFoundation.paperCompletedL_hasSum_logDeriv_of_growth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperADirichletFoundation.paperCompletedL_hasSum_logDeriv {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) :
+  ∃ B,
+    ∀ (z : ℂ),
+      PaperADirichletFoundation.paperCompletedL χ z ≠ 0 →
+        HasSum (fun p => 1 / (z - (divisorZeroIndex₀_val p + 2)) + 1 / divisorZeroIndex₀_val p)
+          (logDeriv (PaperADirichletFoundation.paperCompletedL χ) z - B)
+'PaperADirichletFoundation.paperCompletedL_hasSum_logDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]

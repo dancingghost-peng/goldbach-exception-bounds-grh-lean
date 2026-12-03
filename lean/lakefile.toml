@@ -1,0 +1,54 @@
+name = "SchoenfeldRH"
+defaultTargets = ["PaperA"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[lean_lib]]
+name = "SchoenfeldRH"
+globs = ["SchoenfeldRH", "SchoenfeldRH.+"]
+leanOptions = { autoImplicit = false }
+
+# Comparator harness: the Challenge/Solution pair (comparator.json).
+# Not a default target; Solution needs SchoenfeldRH.Main.
+[[lean_lib]]
+name = "Harness"
+roots = ["Challenge", "Solution"]
+leanOptions = { autoImplicit = false }
+
+# The xi function, Hadamard factorization and the digamma series, vendored from https://github.com/AlexKontorovich/PrimeNumberTheoremAnd
+# at a4fb6989b07e9c76b511807ae93e33e25b820e9b (Apache-2.0); see PrimeNumberTheoremAnd/UPSTREAM.md.
+# leanOptions: copied from upstream's package-level [leanOptions] at that commit.
+[[lean_lib]]
+name = "PrimeNumberTheoremAnd"
+globs = ["PrimeNumberTheoremAnd.+"]
+
+[lean_lib.leanOptions]
+pp.unicode.fun = true
+pp.proofs.withType = false
+autoImplicit = false
+relaxedAutoImplicit = false
+warn.sorry = false
+linter.mathlibStandardSet = true
+linter.style.header = false
+linter.style.openClassical = false
+linter.style.longLine = false
+linter.style.emptyLine = false
+linter.flexible = true
+
+
+# Paper A source closure, assembled without changing upstream sources.
+
+[[lean_lib]]
+name = "GoldbachAudit"
+roots = ["GoldbachAudit", "GoldbachAudit.CertificateA", "GoldbachAudit.PaperAActual", "GoldbachAudit.PaperAAmplitude", "GoldbachAudit.PaperAAssembly", "GoldbachAudit.PaperACompletedL", "GoldbachAudit.PaperAContinuousFourier", "GoldbachAudit.PaperAEnergy", "GoldbachAudit.PaperAFourier", "GoldbachAudit.PaperAGrh", "GoldbachAudit.PaperALoss", "GoldbachAudit.PaperAMajorModel", "GoldbachAudit.PaperAPrimePower", "GoldbachAudit.PaperAPrimeSum", "GoldbachAudit.PaperAWeight", "GoldbachAudit.Reduction"]
+globs = ["GoldbachAudit", "GoldbachAudit.CertificateA", "GoldbachAudit.PaperAActual", "GoldbachAudit.PaperAAmplitude", "GoldbachAudit.PaperAAssembly", "GoldbachAudit.PaperACompletedL", "GoldbachAudit.PaperAContinuousFourier", "GoldbachAudit.PaperAEnergy", "GoldbachAudit.PaperAFourier", "GoldbachAudit.PaperAGrh", "GoldbachAudit.PaperALoss", "GoldbachAudit.PaperAMajorModel", "GoldbachAudit.PaperAPrimePower", "GoldbachAudit.PaperAPrimeSum", "GoldbachAudit.PaperAWeight", "GoldbachAudit.Reduction"]
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "PaperA"
+roots = ["DirichletCompletedAudit", "PaperA", "PaperAActualArcBounds", "PaperAActualArcEndpoint", "PaperAActualEnergy", "PaperAActualPrimitiveErrors", "PaperAActualRationalArcs", "PaperAArcConstantBudget", "PaperAArcFourier", "PaperAArcGeometry", "PaperAArcIntegrals", "PaperAArcNumericalBounds", "PaperABEulerLower", "PaperABLimit", "PaperABPositive", "PaperABSeries", "PaperACharacterError", "PaperACharacterInduction", "PaperAContinuousConvolution", "PaperAContinuousEnergy", "PaperAContinuousTail", "PaperAContinuousTruncation", "PaperACumulativeBasic", "PaperACumulativeBounds", "PaperACumulativeSharp", "PaperACumulativeSharpActual", "PaperADigammaBound", "PaperADirichletEulerBound", "PaperADirichletFiniteContour", "PaperADirichletFiniteExpansion", "PaperADirichletGammaLog", "PaperADirichletGrowth", "PaperADirichletHorizontalHeights", "PaperADirichletHorizontalLogDeriv", "PaperADirichletKernelBounds", "PaperADirichletLBound", "PaperADirichletLogDerivDifference", "PaperADirichletSymmetry", "PaperADirichletZeroLocation", "PaperADirichletZeroSum", "PaperADirichletZeroTruncation", "PaperADivisorTail", "PaperAEndpointCertificates", "PaperAEndpointLogCertificate", "PaperAEvenFourierEnergy", "PaperAFTCSampling", "PaperAFinal", "PaperAFiniteEuler", "PaperAFiniteRectangleResidue", "PaperAFourierMomentDerivative", "PaperAFullDyadic", "PaperAFullLocal", "PaperAGammaGrowth", "PaperAHeightSelection", "PaperAHorizontalLogDeriv", "PaperAL1L2Plancherel", "PaperALatticeApproximation", "PaperALatticeArcNumericalBounds", "PaperALatticeGeometry", "PaperALocalActualRationalArcs", "PaperALocalArcBounds", "PaperALocalDirichletFormula", "PaperALocalDirichletKernel", "PaperALocalGRH", "PaperALocalPrimitiveErrors", "PaperALocalSquaredEnergy", "PaperALocalTwistedBounds", "PaperALocalUniformRationalArc", "PaperALocalZetaFormula", "PaperALocalZetaKernel", "PaperALogIntegral", "PaperALogSquareIntegral", "PaperAMajorArcBudget", "PaperAMangoldtEnergy", "PaperAMellinCauchySchwarz", "PaperAMellinCauchyWeight", "PaperAMellinConstants", "PaperAMellinPhysicalBase", "PaperAMellinPhysicalBudgets", "PaperAMellinPhysicalNorms", "PaperAMellinSamplingBudget", "PaperAMellinScalarIntegrals", "PaperAMellinVerticalBudget", "PaperAMinorArcGeometry", "PaperAMinorModelBudget", "PaperAMinorModelSmall", "PaperAModelBudgets", "PaperAModelTail", "PaperANonunitMass", "PaperAOverlapBounds", "PaperAPhaseDecay", "PaperAPrimeProductCertificate", "PaperAPrimitiveErrorNormalization", "PaperAProvedCircleMethod", "PaperARamanujanDivisors", "PaperARamanujanReality", "PaperARationalCharacterActual", "PaperARationalCharacterCoefficients", "PaperARealPlancherel", "PaperAReciprocalSquares", "PaperARectangleDecomposition", "PaperARectanglePoleKernel", "PaperARectangleResidues", "PaperASingularDecomposition", "PaperASingularDefinitions", "PaperASingularLower", "PaperASingularStrictTransfer", "PaperASquaredContour", "PaperASquaredExplicitFormula", "PaperASquaredHorizontalDecay", "PaperASquaredInfiniteContour", "PaperASquaredMellin", "PaperASquaredMellinInversion", "PaperASquaredPerron", "PaperASquaredVerticalBudget", "PaperASquaredWeightFormula", "PaperASquaredZeroSum", "PaperATotientSecondMoment", "PaperATotientSum", "PaperATwistedContourBase", "PaperATwistedDirichletFormula", "PaperATwistedDirichletHorizontalDecay", "PaperATwistedDirichletPerron", "PaperATwistedFourierDerivative", "PaperATwistedMellin", "PaperATwistedMellinActualRegularity", "PaperATwistedMellinAnalytic", "PaperATwistedMellinBounds", "PaperATwistedMellinDecay", "PaperATwistedMellinRegularity", "PaperATwistedVerticalBounds", "PaperATwistedZeroBounds", "PaperATwistedZetaFormula", "PaperATwistedZetaHorizontalDecay", "PaperATwistedZetaPerron", "PaperAUniformRationalArc", "PaperAWeightedPlancherel", "PaperAZeroCounting", "PaperAZeroKernel", "PaperAZetaCompletion", "PaperAZetaHorizontalHeights", "PaperAZetaKernel", "PaperAZetaSampling", "PaperAZetaTestContour", "PaperAZetaTestPrincipalParts", "PaperAZetaTestZeroTruncation", "PaperAZetaZeroEnumeration"]
+globs = ["DirichletCompletedAudit", "PaperA", "PaperAActualArcBounds", "PaperAActualArcEndpoint", "PaperAActualEnergy", "PaperAActualPrimitiveErrors", "PaperAActualRationalArcs", "PaperAArcConstantBudget", "PaperAArcFourier", "PaperAArcGeometry", "PaperAArcIntegrals", "PaperAArcNumericalBounds", "PaperABEulerLower", "PaperABLimit", "PaperABPositive", "PaperABSeries", "PaperACharacterError", "PaperACharacterInduction", "PaperAContinuousConvolution", "PaperAContinuousEnergy", "PaperAContinuousTail", "PaperAContinuousTruncation", "PaperACumulativeBasic", "PaperACumulativeBounds", "PaperACumulativeSharp", "PaperACumulativeSharpActual", "PaperADigammaBound", "PaperADirichletEulerBound", "PaperADirichletFiniteContour", "PaperADirichletFiniteExpansion", "PaperADirichletGammaLog", "PaperADirichletGrowth", "PaperADirichletHorizontalHeights", "PaperADirichletHorizontalLogDeriv", "PaperADirichletKernelBounds", "PaperADirichletLBound", "PaperADirichletLogDerivDifference", "PaperADirichletSymmetry", "PaperADirichletZeroLocation", "PaperADirichletZeroSum", "PaperADirichletZeroTruncation", "PaperADivisorTail", "PaperAEndpointCertificates", "PaperAEndpointLogCertificate", "PaperAEvenFourierEnergy", "PaperAFTCSampling", "PaperAFinal", "PaperAFiniteEuler", "PaperAFiniteRectangleResidue", "PaperAFourierMomentDerivative", "PaperAFullDyadic", "PaperAFullLocal", "PaperAGammaGrowth", "PaperAHeightSelection", "PaperAHorizontalLogDeriv", "PaperAL1L2Plancherel", "PaperALatticeApproximation", "PaperALatticeArcNumericalBounds", "PaperALatticeGeometry", "PaperALocalActualRationalArcs", "PaperALocalArcBounds", "PaperALocalDirichletFormula", "PaperALocalDirichletKernel", "PaperALocalGRH", "PaperALocalPrimitiveErrors", "PaperALocalSquaredEnergy", "PaperALocalTwistedBounds", "PaperALocalUniformRationalArc", "PaperALocalZetaFormula", "PaperALocalZetaKernel", "PaperALogIntegral", "PaperALogSquareIntegral", "PaperAMajorArcBudget", "PaperAMangoldtEnergy", "PaperAMellinCauchySchwarz", "PaperAMellinCauchyWeight", "PaperAMellinConstants", "PaperAMellinPhysicalBase", "PaperAMellinPhysicalBudgets", "PaperAMellinPhysicalNorms", "PaperAMellinSamplingBudget", "PaperAMellinScalarIntegrals", "PaperAMellinVerticalBudget", "PaperAMinorArcGeometry", "PaperAMinorModelBudget", "PaperAMinorModelSmall", "PaperAModelBudgets", "PaperAModelTail", "PaperANonunitMass", "PaperAOverlapBounds", "PaperAPhaseDecay", "PaperAPrimeProductCertificate", "PaperAPrimitiveErrorNormalization", "PaperAProvedCircleMethod", "PaperARamanujanDivisors", "PaperARamanujanReality", "PaperARationalCharacterActual", "PaperARationalCharacterCoefficients", "PaperARealPlancherel", "PaperAReciprocalSquares", "PaperARectangleDecomposition", "PaperARectanglePoleKernel", "PaperARectangleResidues", "PaperASingularDecomposition", "PaperASingularDefinitions", "PaperASingularLower", "PaperASingularStrictTransfer", "PaperASquaredContour", "PaperASquaredExplicitFormula", "PaperASquaredHorizontalDecay", "PaperASquaredInfiniteContour", "PaperASquaredMellin", "PaperASquaredMellinInversion", "PaperASquaredPerron", "PaperASquaredVerticalBudget", "PaperASquaredWeightFormula", "PaperASquaredZeroSum", "PaperATotientSecondMoment", "PaperATotientSum", "PaperATwistedContourBase", "PaperATwistedDirichletFormula", "PaperATwistedDirichletHorizontalDecay", "PaperATwistedDirichletPerron", "PaperATwistedFourierDerivative", "PaperATwistedMellin", "PaperATwistedMellinActualRegularity", "PaperATwistedMellinAnalytic", "PaperATwistedMellinBounds", "PaperATwistedMellinDecay", "PaperATwistedMellinRegularity", "PaperATwistedVerticalBounds", "PaperATwistedZeroBounds", "PaperATwistedZetaFormula", "PaperATwistedZetaHorizontalDecay", "PaperATwistedZetaPerron", "PaperAUniformRationalArc", "PaperAWeightedPlancherel", "PaperAZeroCounting", "PaperAZeroKernel", "PaperAZetaCompletion", "PaperAZetaHorizontalHeights", "PaperAZetaKernel", "PaperAZetaSampling", "PaperAZetaTestContour", "PaperAZetaTestPrincipalParts", "PaperAZetaTestZeroTruncation", "PaperAZetaZeroEnumeration"]
+leanOptions = { autoImplicit = false }

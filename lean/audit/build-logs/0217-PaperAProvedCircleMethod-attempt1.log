@@ -1,0 +1,9 @@
+GoldbachAudit.PaperA.circleMethod_proved (grh : GoldbachAudit.PaperA.PrimitiveDirichletGRH) (X : ℝ)
+  (hX : 2 * 10 ^ 18 ≤ X) :
+  GoldbachAudit.PaperA.DyadicFourierBounds X
+    (GoldbachAudit.PaperA.paperResidual X (GoldbachAudit.PaperA.paperMajorModel X))
+'GoldbachAudit.PaperA.circleMethod_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.dyadicCountWithConstructedCircleMethod (grh : GoldbachAudit.PaperA.PrimitiveDirichletGRH) (X : ℝ)
+  (hX : 2 * 10 ^ 18 ≤ X) :
+  ↑(GoldbachAudit.PaperA.dyadicExceptions X).card ≤ ⌊841387550000000000 / 183437884010817 * (√X * Real.log X ^ 3)⌋
+'GoldbachAudit.PaperA.dyadicCountWithConstructedCircleMethod' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+GoldbachAudit.PaperA.mellin_vertical_integral_le32 {q : ℕ} [NeZero q] {f h : ℝ → ℂ} {D : ℝ} (hD : 0 < D)
+  (hf : Integrable f volume) (hfTwo : MemLp f 2 volume) (hh : Integrable h volume) (hhTwo : MemLp h 2 volume)
+  (hDeriv : ∀ (ξ : ℝ), 𝓕 h ξ = ↑(2 * Real.pi * ξ) * Complex.I * 𝓕 f ξ) (hfBound : ∫ (v : ℝ), ‖f v‖ ^ 2 ≤ 4)
+  (hhBound : ∫ (v : ℝ), ‖h v‖ ^ 2 ≤ 196 * D ^ 2) :
+  5 / (2 * Real.pi) * ∫ (t : ℝ), PaperADirichletFoundation.paperUq q t * ‖GoldbachAudit.PaperA.mellinFourierTrace f t‖ ≤
+    32 * √D * GoldbachAudit.PaperA.mellinLogBudget q (7 * D)
+'GoldbachAudit.PaperA.mellin_vertical_integral_le32' depends on axioms: [propext, Classical.choice, Quot.sound]

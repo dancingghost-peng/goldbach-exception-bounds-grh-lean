@@ -1,0 +1,23 @@
+PaperADirichletFoundation.reciprocal_difference_le_seven_kernel {rho : ℂ} (hRho : rho.re = 1 / 2) (t : ℝ) :
+  ‖1 / (1 / 4 + ↑t * I - rho) - 1 / (2 + ↑t * I - rho)‖ ≤ 7 * (3 / 2 / ((3 / 2) ^ 2 + (t - rho.im) ^ 2))
+'PaperADirichletFoundation.reciprocal_difference_le_seven_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperADirichletFoundation.logDeriv_difference_le_seven_of_kernel.{u_1} {iota : Type u_1} {f : ℂ → ℂ} (rho : iota → ℂ)
+  (hRho : ∀ (i : iota), (rho i).re = 1 / 2)
+  (hExpansion : ∃ B, ∀ (z : ℂ), f z ≠ 0 → HasSum (fun i => 1 / (z - rho i) + 1 / (rho i - 2)) (logDeriv f z - B))
+  (t : ℝ) (hLeft : f (1 / 4 + ↑t * I) ≠ 0) (hRight : f (2 + ↑t * I) ≠ 0)
+  (hKernel : HasSum (fun i => 3 / 2 / ((3 / 2) ^ 2 + (t - (rho i).im) ^ 2)) (logDeriv f (2 + ↑t * I)).re) :
+  ‖logDeriv f (1 / 4 + ↑t * I) - logDeriv f (2 + ↑t * I)‖ ≤ 7 * (logDeriv f (2 + ↑t * I)).re
+'PaperADirichletFoundation.logDeriv_difference_le_seven_of_kernel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperADirichletFoundation.paperCompletedL_logDeriv_difference_le_seven {q : ℕ} [NeZero q]
+  (grh : PaperADirichletFoundation.PrimitiveDirichletGRH) {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) (t : ℝ) :
+  ‖logDeriv (PaperADirichletFoundation.paperCompletedL χ) (1 / 4 + ↑t * I) -
+        logDeriv (PaperADirichletFoundation.paperCompletedL χ) (2 + ↑t * I)‖ ≤
+    7 * (logDeriv (PaperADirichletFoundation.paperCompletedL χ) (2 + ↑t * I)).re
+'PaperADirichletFoundation.paperCompletedL_logDeriv_difference_le_seven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

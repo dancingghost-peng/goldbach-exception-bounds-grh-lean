@@ -1,0 +1,6 @@
+GoldbachAudit.PaperA.mellinFourierTrace_weighted_integral {f h : ℝ → ℂ} {T : ℝ} (hT : T ≠ 0) (hf : Integrable f volume)
+  (hfTwo : MemLp f 2 volume) (hh : Integrable h volume) (hhTwo : MemLp h 2 volume)
+  (hDeriv : ∀ (ξ : ℝ), 𝓕 h ξ = ↑(2 * Real.pi * ξ) * Complex.I * 𝓕 f ξ) :
+  ∫ (t : ℝ), (1 + (t / T) ^ 2) * ‖GoldbachAudit.PaperA.mellinFourierTrace f t‖ ^ 2 =
+    2 * Real.pi * ((∫ (v : ℝ), ‖f v‖ ^ 2) + T⁻¹ ^ 2 * ∫ (v : ℝ), ‖h v‖ ^ 2)
+'GoldbachAudit.PaperA.mellinFourierTrace_weighted_integral' depends on axioms: [propext, Classical.choice, Quot.sound]

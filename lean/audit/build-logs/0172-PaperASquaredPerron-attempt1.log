@@ -1,0 +1,6 @@
+GoldbachAudit.PaperA.paperSquaredWeight_perron {X : ℝ} (hX : 0 < X) :
+  HasSum (fun n => ↑(Λ n) * GoldbachAudit.PaperA.paperSquaredWeight (↑n / X))
+    (1 / (2 * ↑Real.pi) *
+      ∫ (t : ℝ),
+        -logDeriv riemannZeta (2 + ↑t * I) * ↑X ^ (2 + ↑t * I) * GoldbachAudit.PaperA.paperSquaredMellin (2 + ↑t * I))
+'GoldbachAudit.PaperA.paperSquaredWeight_perron' depends on axioms: [propext, Classical.choice, Quot.sound]

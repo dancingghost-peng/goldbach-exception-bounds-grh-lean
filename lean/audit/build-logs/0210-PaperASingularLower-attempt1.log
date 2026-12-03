@@ -1,0 +1,13 @@
+GoldbachAudit.PaperA.paperSingular_actual_strict_lower {N H : ℕ} (hN : 0 < N) (hEven : Even N) (hH : 1200000 ≤ H) :
+  13 / 10 < ∑ h ∈ Finset.Icc 1 H, GoldbachAudit.PaperA.paperSingularTerm h N
+'GoldbachAudit.PaperA.paperSingular_actual_strict_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperSingularSeries_actual_strict_lower {X : ℝ} (hX : 2 * 10 ^ 18 ≤ X) {N : ℕ} (hN : 0 < N)
+  (hEven : Even N) : 13 / 10 < GoldbachAudit.PaperA.paperSingularSeries X N
+'GoldbachAudit.PaperA.paperSingularSeries_actual_strict_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.paperSingularSeries_actual_dyadic_lower {X : ℝ} (hX : 2 * 10 ^ 18 ≤ X) (N : ℕ) (hNX : X < ↑N)
+  (_hN2X : ↑N ≤ 2 * X) (hEven : Even N) : 13 / 10 ≤ GoldbachAudit.PaperA.paperSingularSeries X N
+'GoldbachAudit.PaperA.paperSingularSeries_actual_dyadic_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

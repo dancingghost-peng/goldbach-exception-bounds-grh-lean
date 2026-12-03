@@ -1,0 +1,2 @@
+'GoldbachAudit.PaperA.paper_squarefree_prefix_le_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paper_generic_divisor_mean_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

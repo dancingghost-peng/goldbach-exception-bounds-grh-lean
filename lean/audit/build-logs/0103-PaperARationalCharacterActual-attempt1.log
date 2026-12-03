@@ -1,0 +1,2 @@
+'GoldbachAudit.PaperA.paperFiniteCharacterSum_eq_tsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperFiniteRationalSum_eq_mangoldtSum' depends on axioms: [propext, Classical.choice, Quot.sound]

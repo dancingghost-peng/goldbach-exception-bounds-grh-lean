@@ -1,0 +1,13 @@
+GoldbachAudit.PaperA.paperTwistedWeight_dirichlet_perron {q : ℕ} [NeZero q] (χ : DirichletCharacter ℂ q) (B : ℝ) {X : ℝ}
+  (hX : 0 < X) :
+  HasSum (fun n => ((fun n => χ ↑n) * fun n => ↑(Λ n)) n * GoldbachAudit.PaperA.paperTwistedWeight B (↑n / X))
+    (1 / (2 * ↑Real.pi) *
+      ∫ (t : ℝ),
+        -logDeriv (DirichletCharacter.LFunction χ) (2 + ↑t * I) * ↑X ^ (2 + ↑t * I) *
+          GoldbachAudit.PaperA.paperTwistedMellin B (2 + ↑t * I))
+'GoldbachAudit.PaperA.paperTwistedWeight_dirichlet_perron' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.twistedDirichletVerticalIntegrand_right_integrable {q : ℕ} [NeZero q] (χ : DirichletCharacter ℂ q)
+  (B : ℝ) {X : ℝ} (hX : 0 < X) : Integrable (GoldbachAudit.PaperA.twistedDirichletVerticalIntegrand χ X B 2) volume
+'GoldbachAudit.PaperA.twistedDirichletVerticalIntegrand_right_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,46 @@
+PaperAFiniteRectangleResidue.finitePrincipalSum_analyticAt (S : Finset ℂ) (res : ℂ → ℂ) {x : ℂ} (hx : ∀ p ∈ S, x ≠ p) :
+  AnalyticAt ℂ (fun z => ∑ p ∈ S, res p / (z - p)) x
+'PaperAFiniteRectangleResidue.finitePrincipalSum_analyticAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAFiniteRectangleResidue.finitePrincipalParts_regularization (S : Finset ℂ) (res f : ℂ → ℂ) (U : Set ℂ)
+  (hAway : ∀ x ∈ U, x ∉ S → AnalyticAt ℂ f x)
+  (hPrincipal : ∀ p ∈ S, ∃ g, AnalyticAt ℂ g p ∧ ∀ᶠ (z : ℂ) in 𝓝[≠] p, f z = res p / (z - p) + g z) :
+  ∃ R, AnalyticOnNhd ℂ R U ∧ ∀ z ∉ S, R z = f z - ∑ p ∈ S, res p / (z - p)
+'PaperAFiniteRectangleResidue.finitePrincipalParts_regularization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperAFiniteRectangleResidue.BoundaryIntegrable.const_mul {f : ℂ → ℂ} {a b c d : ℝ}
+  (hf : PaperAFiniteRectangleResidue.BoundaryIntegrable f a b c d) (v : ℂ) :
+  PaperAFiniteRectangleResidue.BoundaryIntegrable (fun z => v * f z) a b c d
+'PaperAFiniteRectangleResidue.BoundaryIntegrable.const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAFiniteRectangleResidue.BoundaryIntegrable.sum.{u_1} {ι : Type u_1} (S : Finset ι) {f : ι → ℂ → ℂ} {a b c d : ℝ}
+  (hf : ∀ i ∈ S, PaperAFiniteRectangleResidue.BoundaryIntegrable (f i) a b c d) :
+  PaperAFiniteRectangleResidue.BoundaryIntegrable (fun z => ∑ i ∈ S, f i z) a b c d
+'PaperAFiniteRectangleResidue.BoundaryIntegrable.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAFiniteRectangleResidue.boundaryIntegrable_of_analyticOnNhd {f : ℂ → ℂ} {a b c d : ℝ}
+  (hf : AnalyticOnNhd ℂ f (uIcc a b ×ℂ uIcc c d)) : PaperAFiniteRectangleResidue.BoundaryIntegrable f a b c d
+'PaperAFiniteRectangleResidue.boundaryIntegrable_of_analyticOnNhd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperAFiniteRectangleResidue.realBoundary_add {f g : ℂ → ℂ} {a b c d : ℝ}
+  (hf : PaperAFiniteRectangleResidue.BoundaryIntegrable f a b c d)
+  (hg : PaperAFiniteRectangleResidue.BoundaryIntegrable g a b c d) :
+  realBoundary (fun z => f z + g z) a b c d = realBoundary f a b c d + realBoundary g a b c d
+'PaperAFiniteRectangleResidue.realBoundary_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAFiniteRectangleResidue.realBoundary_const_mul (f : ℂ → ℂ) (v : ℂ) (a b c d : ℝ) :
+  realBoundary (fun z => v * f z) a b c d = v * realBoundary f a b c d
+'PaperAFiniteRectangleResidue.realBoundary_const_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAFiniteRectangleResidue.realBoundary_sum.{u_1} {ι : Type u_1} (S : Finset ι) (f : ι → ℂ → ℂ) (a b c d : ℝ)
+  (hf : ∀ i ∈ S, PaperAFiniteRectangleResidue.BoundaryIntegrable (f i) a b c d) :
+  realBoundary (fun z => ∑ i ∈ S, f i z) a b c d = ∑ i ∈ S, realBoundary (f i) a b c d
+'PaperAFiniteRectangleResidue.realBoundary_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAFiniteRectangleResidue.realBoundary_congr {f g : ℂ → ℂ} {a b c d : ℝ}
+  (hBottom : ∀ x ∈ uIcc a b, f (↑x + ↑c * I) = g (↑x + ↑c * I))
+  (hTop : ∀ x ∈ uIcc a b, f (↑x + ↑d * I) = g (↑x + ↑d * I))
+  (hRight : ∀ y ∈ uIcc c d, f (↑b + ↑y * I) = g (↑b + ↑y * I))
+  (hLeft : ∀ y ∈ uIcc c d, f (↑a + ↑y * I) = g (↑a + ↑y * I)) : realBoundary f a b c d = realBoundary g a b c d
+'PaperAFiniteRectangleResidue.realBoundary_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAFiniteRectangleResidue.realBoundary_finite_residue (S : Finset ℂ) (res f : ℂ → ℂ) (a b c d : ℝ)
+  (hInside : ∀ p ∈ S, p.re ∈ Ioo a b ∧ p.im ∈ Ioo c d) (hAway : ∀ x ∈ uIcc a b ×ℂ uIcc c d, x ∉ S → AnalyticAt ℂ f x)
+  (hPrincipal : ∀ p ∈ S, ∃ g, AnalyticAt ℂ g p ∧ ∀ᶠ (z : ℂ) in 𝓝[≠] p, f z = res p / (z - p) + g z) :
+  realBoundary f a b c d = 2 * ↑Real.pi * I * ∑ p ∈ S, res p
+'PaperAFiniteRectangleResidue.realBoundary_finite_residue' depends on axioms: [propext, Classical.choice, Quot.sound]

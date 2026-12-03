@@ -1,0 +1,37 @@
+PaperAZetaFoundation.paperZetaCompletion_differentiable : Differentiable ℂ PaperAZetaFoundation.paperZetaCompletion
+'PaperAZetaFoundation.paperZetaCompletion_differentiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAZetaFoundation.paperZetaCompletion_zero : PaperAZetaFoundation.paperZetaCompletion 0 = 1
+'PaperAZetaFoundation.paperZetaCompletion_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAZetaFoundation.paperZetaCompletion_zero_ne_zero : PaperAZetaFoundation.paperZetaCompletion 0 ≠ 0
+'PaperAZetaFoundation.paperZetaCompletion_zero_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAZetaFoundation.paperZetaCompletion_nontrivial : ∃ s, PaperAZetaFoundation.paperZetaCompletion s ≠ 0
+'PaperAZetaFoundation.paperZetaCompletion_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAZetaFoundation.paperZetaCompletion_one_sub (s : ℂ) :
+  PaperAZetaFoundation.paperZetaCompletion (1 - s) = PaperAZetaFoundation.paperZetaCompletion s
+'PaperAZetaFoundation.paperZetaCompletion_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAZetaFoundation.paperZetaCompletion_one : PaperAZetaFoundation.paperZetaCompletion 1 = 1
+'PaperAZetaFoundation.paperZetaCompletion_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAZetaFoundation.paperZetaCompletion_eq_raw {s : ℂ} (hs0 : s ≠ 0) (hs1 : s ≠ 1) :
+  PaperAZetaFoundation.paperZetaCompletion s = s * (s - 1) * completedRiemannZeta s
+'PaperAZetaFoundation.paperZetaCompletion_eq_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAZetaFoundation.logDeriv_paperZetaCompletion (s : ℂ) :
+  logDeriv PaperAZetaFoundation.paperZetaCompletion s = logDeriv riemannXi s
+'PaperAZetaFoundation.logDeriv_paperZetaCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAZetaFoundation.paperZetaCompletion_order_one :
+  Hadamard.EntireOfOrderAtMost 1 PaperAZetaFoundation.paperZetaCompletion
+'PaperAZetaFoundation.paperZetaCompletion_order_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAZetaFoundation.analyticOrderNatAt_paperZetaCompletion_zero :
+  analyticOrderNatAt PaperAZetaFoundation.paperZetaCompletion 0 = 0
+'PaperAZetaFoundation.analyticOrderNatAt_paperZetaCompletion_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PaperAZetaFoundation.paperZetaCompletion_factorization :
+  ∃ P,
+    P.degree ≤ 1 ∧
+      ∀ (z : ℂ),
+        PaperAZetaFoundation.paperZetaCompletion z =
+          cexp (Polynomial.eval z P) *
+            Hadamard.divisorCanonicalProduct 1 PaperAZetaFoundation.paperZetaCompletion univ z
+'PaperAZetaFoundation.paperZetaCompletion_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperAZetaFoundation.paperZetaCompletion_zeros_summable : Summable fun p => ‖Hadamard.divisorZeroIndex₀_val p‖⁻¹ ^ 2
+'PaperAZetaFoundation.paperZetaCompletion_zeros_summable' depends on axioms: [propext, Classical.choice, Quot.sound]

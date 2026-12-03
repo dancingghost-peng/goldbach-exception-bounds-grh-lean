@@ -1,0 +1,4 @@
+GoldbachAudit.PaperA.cumulativeExceptions_card_split {Y : ℝ} (hY : 8 ≤ Y) :
+  #(GoldbachAudit.PaperA.cumulativeExceptions Y) =
+    #(GoldbachAudit.PaperA.cumulativeExceptions (Y / 2)) + #(GoldbachAudit.PaperA.dyadicExceptions (Y / 2))
+'GoldbachAudit.PaperA.cumulativeExceptions_card_split' depends on axioms: [propext, Classical.choice, Quot.sound]

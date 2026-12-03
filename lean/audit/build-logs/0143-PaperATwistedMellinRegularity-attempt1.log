@@ -1,0 +1,32 @@
+GoldbachAudit.PaperA.paperTwistedMellin_vertical_hasDerivAt (sigma B : ℝ)
+  (hg : Integrable (GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B) volume)
+  (hvg : Integrable (fun v => ↑v * GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B v) volume) (t : ℝ) :
+  HasDerivAt (fun t => GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I))
+    (GoldbachAudit.PaperA.paperTwistedMellinVerticalDerivative sigma B t) t
+'GoldbachAudit.PaperA.paperTwistedMellin_vertical_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_vertical_deriv_eq (sigma B : ℝ)
+  (hg : Integrable (GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B) volume)
+  (hvg : Integrable (fun v => ↑v * GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B v) volume) :
+  (deriv fun t => GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I)) =
+    GoldbachAudit.PaperA.paperTwistedMellinVerticalDerivative sigma B
+'GoldbachAudit.PaperA.paperTwistedMellin_vertical_deriv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperTwistedMellin_vertical_contDiff (sigma B : ℝ)
+  (hg : Integrable (GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B) volume)
+  (hvg : Integrable (fun v => ↑v * GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B v) volume) :
+  ContDiff ℝ 1 fun t => GoldbachAudit.PaperA.paperTwistedMellin B (↑sigma + ↑t * I)
+'GoldbachAudit.PaperA.paperTwistedMellin_vertical_contDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperTwistedPhysical_moment_fourier_derivative {sigma : ℝ} (hSigma : 0 < sigma) (B : ℝ)
+  (hg : Integrable (GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B) volume)
+  (hh : Integrable (GoldbachAudit.PaperA.paperTwistedMellinPhysicalDerivative sigma B) volume)
+  (hvg : Integrable (fun v => ↑v * GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B v) volume)
+  (hvh : Integrable (fun v => ↑v * GoldbachAudit.PaperA.paperTwistedMellinPhysicalDerivative sigma B v) volume)
+  (xi : ℝ) :
+  𝓕
+      (fun v =>
+        GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B v +
+          ↑v * GoldbachAudit.PaperA.paperTwistedMellinPhysicalDerivative sigma B v)
+      xi =
+    ↑(2 * Real.pi * xi) * I * 𝓕 (fun v => ↑v * GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B v) xi
+'GoldbachAudit.PaperA.paperTwistedPhysical_moment_fourier_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

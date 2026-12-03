@@ -1,0 +1,102 @@
+{
+  "description": "Reviewed complete types in reviewed-entrypoints.lean.in are the authoritative interface specifications. Proposition binder names and constants below are supplementary diagnostics, separate from kernel axioms. All public theorem types and every binder are exported.",
+  "entrypoints": {
+    "GoldbachAudit.PaperA.uniformRationalArcUnderGRH": {
+      "proposition_binders": ["hX", "grh", "hh", "hhQ", "hCop", "hBeta"],
+      "note": "Actual rational arcs, X >= 10^18, strict constant 37, global GRH and displayed geometric conditions only.",
+      "required_binder_constants": {"grh": "GoldbachAudit.PaperA.PrimitiveDirichletGRH"}
+    },
+    "GoldbachAudit.PaperA.uniformRationalArcUnderLocalGRH": {
+      "proposition_binders": ["hX", "grh", "hh", "hhQ", "hCop", "hBeta"],
+      "note": "Actual rational arcs, X >= 10^18, constant 37, GRH only for primitive conductors up to floor(sqrt X), at all heights.",
+      "required_binder_constants": {"grh": "GoldbachAudit.PaperA.PrimitiveDirichletGRHUpTo"}
+    },
+    "GoldbachAudit.PaperA.dyadicCountUnderGRH_proved": {
+      "proposition_binders": [
+        "hX",
+        "grh"
+      ],
+      "note": "Threshold and GRH only; no circleMethod or analytic estimate argument.",
+      "required_binder_constants": {
+        "grh": "GoldbachAudit.PaperA.PrimitiveDirichletGRH"
+      }
+    },
+    "GoldbachAudit.PaperA.circleMethod_proved": {
+      "proposition_binders": [
+        "grh",
+        "hX"
+      ],
+      "note": "Constructs the actual residual bounds from GRH and the threshold.",
+      "required_binder_constants": {
+        "grh": "GoldbachAudit.PaperA.PrimitiveDirichletGRH"
+      }
+    },
+    "GoldbachAudit.PaperA.dyadicCountUnderLocalGRH": {
+      "proposition_binders": [
+        "hX",
+        "grh"
+      ],
+      "note": "Threshold and conductor-local GRH at all heights.",
+      "required_binder_constants": {
+        "grh": "GoldbachAudit.PaperA.PrimitiveDirichletGRHUpTo"
+      }
+    },
+    "GoldbachAudit.PaperA.cumulativeCountUnderGRH_proved": {
+      "proposition_binders": [
+        "grh",
+        "hVerification",
+        "hY"
+      ],
+      "note": "Published finite Goldbach verification is an explicit premise, and is not a Lean-proved computation in this package.",
+      "required_binder_constants": {
+        "grh": "GoldbachAudit.PaperA.PrimitiveDirichletGRH",
+        "hVerification": "GoldbachAudit.PaperA.FiniteGoldbachVerification"
+      }
+    },
+    "GoldbachAudit.PaperA.cumulativeSharpUnderGRH": {
+      "proposition_binders": [
+        "hY",
+        "grh",
+        "hVerification"
+      ],
+      "note": "GRH, endpoint range and the explicit finite-verification premise.",
+      "required_binder_constants": {
+        "grh": "GoldbachAudit.PaperA.PrimitiveDirichletGRH",
+        "hVerification": "GoldbachAudit.PaperA.FiniteGoldbachVerification"
+      }
+    },
+    "GoldbachAudit.PaperA.cumulativeCountUnderLocalGRH": {
+      "proposition_binders": ["hY", "grh", "hVerification"],
+      "note": "Y >= 4e18, conductor-local GRH up to floor(sqrt Y), and the explicit finite-verification premise.",
+      "required_binder_constants": {
+        "grh": "GoldbachAudit.PaperA.PrimitiveDirichletGRHUpTo",
+        "hVerification": "GoldbachAudit.PaperA.FiniteGoldbachVerification"
+      }
+    },
+    "GoldbachAudit.PaperA.cumulativeSharpUnderLocalGRH": {
+      "proposition_binders": [
+        "hY",
+        "grh",
+        "hVerification"
+      ],
+      "note": "Conductor-local GRH, endpoint range and the explicit finite-verification premise.",
+      "required_binder_constants": {
+        "grh": "GoldbachAudit.PaperA.PrimitiveDirichletGRHUpTo",
+        "hVerification": "GoldbachAudit.PaperA.FiniteGoldbachVerification"
+      }
+    },
+    "GoldbachAudit.PaperA.paperEndpoint_represented_fraction_under_grh": {
+      "proposition_binders": [
+        "grh"
+      ],
+      "note": "Actual represented density in (4e18,8e18] exceeds 63.95%; GRH only.",
+      "required_binder_constants": {
+        "grh": "GoldbachAudit.PaperA.PrimitiveDirichletGRH"
+      }
+    },
+    "GoldbachAudit.PaperA.paperActualResidual_even_fourier_energy": {
+      "proposition_binders": [],
+      "note": "Exact even Fourier energy of the actual residual S^2-P^2; arbitrary real X, without GRH or analytic input hypotheses."
+    }
+  }
+}

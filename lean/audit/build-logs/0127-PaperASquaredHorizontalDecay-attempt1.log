@@ -1,0 +1,28 @@
+PaperASquaredHorizontalDecay.lean:162:8: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PaperASquaredHorizontalDecay.lean:162:12: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PaperASquaredHorizontalDecay.lean:162:12: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+GoldbachAudit.PaperA.norm_paperSquaredMellin_horizontal_le {sigma t : ℝ} (hLo : 1 / 4 ≤ sigma) (hHi : sigma ≤ 2)
+  (hT : 0 < |t|) : ‖GoldbachAudit.PaperA.paperSquaredMellin (↑sigma + ↑t * I)‖ ≤ 73 / t ^ 2
+'GoldbachAudit.PaperA.norm_paperSquaredMellin_horizontal_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.horizontal_log_budget_le_linear {t C : ℝ} (hT : 4 ≤ t) (hC : 0 ≤ C) :
+  32 * PaperADirichletFoundation.paperUq 1 t ^ 2 + C * Real.log (|t| + 2) + 6 ≤ (4614 + 2 * C) * t
+'GoldbachAudit.PaperA.horizontal_log_budget_le_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.exists_squaredHorizontalEdges_tendsto_zero
+  (grh : PaperADirichletFoundation.PrimitiveDirichletGRH) :
+  ∃ T,
+    Tendsto T atTop atTop ∧
+      (∀ (n : ℕ), ↑n + 4 < T n) ∧
+        (∀ (n : ℕ) (rho : ℂ), PaperAZetaFoundation.paperZetaCompletion rho = 0 → |rho.im| ≠ T n) ∧
+          ∀ (X : ℝ),
+            1 ≤ X →
+              Tendsto (fun n => GoldbachAudit.PaperA.squaredHorizontalEdge X (T n)) atTop (𝓝 0) ∧
+                Tendsto (fun n => GoldbachAudit.PaperA.squaredHorizontalEdge X (-T n)) atTop (𝓝 0)
+'GoldbachAudit.PaperA.exists_squaredHorizontalEdges_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,9 @@
+GoldbachAudit.PaperA.squaredWeight_explicit_formula {X : ℝ} (hX : 1 ≤ X) (grh : PrimitiveDirichletGRH) :
+  ∑' (n : ℕ), ↑(Λ n) * GoldbachAudit.PaperA.paperSquaredWeight (↑n / X) =
+    13 / 6 * ↑X -
+        ∑' (p : PaperZetaZeroIndex), GoldbachAudit.PaperA.scaledSquaredMellin X (GoldbachAudit.PaperA.zetaZeroPoint p) +
+      GoldbachAudit.PaperA.squaredLeftRemainder X
+'GoldbachAudit.PaperA.squaredWeight_explicit_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.norm_squaredWeight_error_le {X : ℝ} (hX : 1 ≤ X) (grh : PrimitiveDirichletGRH) :
+  ‖∑' (n : ℕ), ↑(Λ n) * GoldbachAudit.PaperA.paperSquaredWeight (↑n / X) - 13 / 6 * ↑X‖ ≤ 240 * √X + 3000 * X ^ (1 / 4)
+'GoldbachAudit.PaperA.norm_squaredWeight_error_le' depends on axioms: [propext, Classical.choice, Quot.sound]

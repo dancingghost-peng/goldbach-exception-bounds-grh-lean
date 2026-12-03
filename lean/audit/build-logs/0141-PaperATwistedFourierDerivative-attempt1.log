@@ -1,0 +1,19 @@
+GoldbachAudit.PaperA.paperTwistedSlopeWeight_hasMellin {s : ℂ} (hs : 0 < s.re) (B : ℝ) :
+  HasMellin (GoldbachAudit.PaperA.paperTwistedSlopeWeight B) s (GoldbachAudit.PaperA.paperTwistedSlopeMellin B s)
+'GoldbachAudit.PaperA.paperTwistedSlopeWeight_hasMellin' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperTwistedDerivativeWeight_hasMellin {s : ℂ} (hs : 0 < s.re) (sigma B : ℝ) :
+  HasMellin (GoldbachAudit.PaperA.paperTwistedDerivativeWeight sigma B) s
+    ((s - ↑sigma) * GoldbachAudit.PaperA.paperTwistedMellin B s)
+'GoldbachAudit.PaperA.paperTwistedDerivativeWeight_hasMellin' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperTwistedPhysical_fourier_derivative {sigma : ℝ} (hSigma : 0 < sigma) (B t : ℝ) :
+  𝓕 (GoldbachAudit.PaperA.paperTwistedMellinPhysicalDerivative sigma B) (t / (2 * Real.pi)) =
+    ↑t * I * 𝓕 (GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B) (t / (2 * Real.pi))
+'GoldbachAudit.PaperA.paperTwistedPhysical_fourier_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.paperTwistedPhysical_fourier_derivative_frequency {sigma : ℝ} (hSigma : 0 < sigma) (B xi : ℝ) :
+  𝓕 (GoldbachAudit.PaperA.paperTwistedMellinPhysicalDerivative sigma B) xi =
+    ↑(2 * Real.pi * xi) * I * 𝓕 (GoldbachAudit.PaperA.paperTwistedMellinPhysical sigma B) xi
+'GoldbachAudit.PaperA.paperTwistedPhysical_fourier_derivative_frequency' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

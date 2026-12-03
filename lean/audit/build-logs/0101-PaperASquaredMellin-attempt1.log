@@ -1,0 +1,37 @@
+'GoldbachAudit.PaperA.paperSquaredMellin_eq_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperSquaredMellin_intervalIntegrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperSquaredMellin_integrableOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.mul_cpow_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.sq_mul_cpow_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperSquaredMellin_rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperSquaredMellin_plateau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperSquaredMellin_falling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperSquaredMellin_eq_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperSquaredMellin_eq_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.two_rpow_three_halves_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.three_rpow_three_halves_le_eleven_halves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachAudit.PaperA.norm_squaredMellin_rising_density_le_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachAudit.PaperA.norm_squaredMellin_falling_density_le_eleven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachAudit.PaperA.norm_squaredMellin_first_atom_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.norm_squaredMellin_second_atom_le_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.norm_paperSquaredMellinNumerator_le_twenty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachAudit.PaperA.norm_paperSquaredMellin_le_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.squaredMellin_halfLine_denominator_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachAudit.PaperA.squaredMellin_quarterLine_denominator_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GoldbachAudit.PaperA.norm_paperSquaredMellin_quarterLine_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.norm_paperSquaredMellin_halfLine_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperSquaredMellin_zetaZero_norm_summable_and_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

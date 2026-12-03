@@ -1,0 +1,11 @@
+GoldbachAudit.PaperA.paperMajorArc_bound_under_grh {X : ℝ} (hX : 2 * 10 ^ 18 ≤ X)
+  (grh : GoldbachAudit.PaperA.PrimitiveDirichletGRH) (x : AddCircle 1) :
+  x ∈ GoldbachAudit.PaperA.paperMajorArcs X →
+    ‖GoldbachAudit.PaperA.mangoldtSum X x - GoldbachAudit.PaperA.paperMajorModel X x‖ ^ 2 ≤
+      15 * (X * √X * Real.log X ^ 2)
+'GoldbachAudit.PaperA.paperMajorArc_bound_under_grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+GoldbachAudit.PaperA.paperMinorArc_bound_under_grh {X : ℝ} (hX : 2 * 10 ^ 18 ≤ X)
+  (grh : GoldbachAudit.PaperA.PrimitiveDirichletGRH) (x : AddCircle 1) :
+  x ∉ GoldbachAudit.PaperA.paperMajorArcs X →
+    ‖GoldbachAudit.PaperA.mangoldtSum X x‖ ^ 2 ≤ 1945 * (X * √X * Real.log X ^ 2)
+'GoldbachAudit.PaperA.paperMinorArc_bound_under_grh' depends on axioms: [propext, Classical.choice, Quot.sound]

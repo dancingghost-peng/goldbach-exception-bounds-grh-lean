@@ -1,0 +1,12 @@
+GoldbachAudit.PaperA.paperContinuousTerm_square_fourier_eq_mainTerm {X : ℝ} (hX : 0 < X) (N : ℝ) :
+  ∫ (beta : ℝ), GoldbachAudit.PaperA.paperContinuousTerm X beta ^ 2 * GoldbachAudit.PaperA.paperPhase (-N) beta =
+    ↑(GoldbachAudit.PaperA.paperMainTerm X N)
+'GoldbachAudit.PaperA.paperContinuousTerm_square_fourier_eq_mainTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+GoldbachAudit.PaperA.paperContinuousTerm_square_fourier_value {X N : ℝ} (hX : 0 < X) (hNX : X ≤ N) (hN2X : N ≤ 2 * X) :
+  ∫ (beta : ℝ), GoldbachAudit.PaperA.paperContinuousTerm X beta ^ 2 * GoldbachAudit.PaperA.paperPhase (-N) beta =
+    ↑(N - X / 4)
+'GoldbachAudit.PaperA.paperContinuousTerm_square_fourier_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

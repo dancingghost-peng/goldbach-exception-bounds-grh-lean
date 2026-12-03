@@ -1,0 +1,15 @@
+PaperADirichletFoundation.paperZeroWindow_finset_card_le {q : ℕ} [NeZero q]
+  (grh : PaperADirichletFoundation.PrimitiveDirichletGRH) {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) (t : ℝ) (s : Finset (PaperADirichletFoundation.PaperZeroIndex χ))
+  (hs : ∀ p ∈ s, p ∈ PaperADirichletFoundation.paperZeroWindow χ t) :
+  ↑s.card ≤ 13 / 12 * PaperADirichletFoundation.paperUq q t
+'PaperADirichletFoundation.paperZeroWindow_finset_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperADirichletFoundation.paperZeroWindow_finite {q : ℕ} [NeZero q]
+  (grh : PaperADirichletFoundation.PrimitiveDirichletGRH) {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) (t : ℝ) : (PaperADirichletFoundation.paperZeroWindow χ t).Finite
+'PaperADirichletFoundation.paperZeroWindow_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+PaperADirichletFoundation.paperZeroWindow_ncard_le {q : ℕ} [NeZero q]
+  (grh : PaperADirichletFoundation.PrimitiveDirichletGRH) {χ : DirichletCharacter ℂ q} (hχ : χ ≠ 1)
+  (hPrimitive : χ.IsPrimitive) (t : ℝ) :
+  ↑(PaperADirichletFoundation.paperZeroWindow χ t).ncard ≤ 13 / 12 * PaperADirichletFoundation.paperUq q t
+'PaperADirichletFoundation.paperZeroWindow_ncard_le' depends on axioms: [propext, Classical.choice, Quot.sound]

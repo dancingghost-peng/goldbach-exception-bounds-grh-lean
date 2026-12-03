@@ -1,0 +1,15 @@
+PaperAContinuousTruncation.lean:86:2: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PaperAContinuousTruncation.lean:86:6: warning: Unused tactic linter: `ring` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+PaperAContinuousTruncation.lean:86:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+GoldbachAudit.PaperA.paperContinuousTerm_truncation_error {X r : ℝ} (hX : 0 < X) (hr : 0 < r) (N : ℝ) :
+  ‖(∫ (beta : ℝ) in -r..r,
+          GoldbachAudit.PaperA.paperContinuousTerm X beta ^ 2 * GoldbachAudit.PaperA.paperPhase (-N) beta) -
+        ↑(GoldbachAudit.PaperA.paperMainTerm X N)‖ ≤
+    25 / (6 * Real.pi ^ 4 * X ^ 2 * r ^ 3)
+'GoldbachAudit.PaperA.paperContinuousTerm_truncation_error' depends on axioms: [propext, Classical.choice, Quot.sound]

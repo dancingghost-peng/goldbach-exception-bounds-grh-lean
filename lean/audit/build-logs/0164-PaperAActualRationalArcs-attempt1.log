@@ -1,0 +1,5 @@
+'GoldbachAudit.PaperA.paperRationalArc_error_cost_under_grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperRationalArc_error_lt_thirtySeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachAudit.PaperA.paperRationalArc_lattice_error_lt_thirtySeven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
