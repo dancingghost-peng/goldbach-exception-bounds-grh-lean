@@ -1,4 +1,6 @@
-# Explicit Goldbach Exception Bounds under GRH — Lean Formalization
+# Explicit Dyadic and Cumulative Bounds for Goldbach Exceptions under GRH
+
+*Lean Formalization*
 
 **Date: 2026-12-03**  
 **Status: Research code; manuscript awaiting independent expert review.**
