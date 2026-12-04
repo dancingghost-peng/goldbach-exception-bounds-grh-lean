@@ -95,9 +95,13 @@ $$
 
 For the real Fourier residual
 
-$$
-R(N)=\operatorname{Re}\int_0^1(S(\alpha)^2-P(\alpha)^2)e(-N\alpha)\,d\alpha,
-$$
+```math
+R(N)=\Re\left(
+\int_0^1
+\left(S(\alpha)^2-P(\alpha)^2\right)
+e(-N\alpha)\,d\alpha
+\right).
+```
 
 Parseval, the arc bounds, and completing the square yield
 
