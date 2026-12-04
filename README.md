@@ -41,14 +41,15 @@ The order $\sqrt X(\log X)^3$ is classical. The manuscript develops explicit con
 
 Use the compactly supported weight
 
-$$
-w(u)=\begin{cases}
-4u,&0\le u\le1/4,\\
-1,&1/4<u\le2,\\
-3-u,&2<u\le3,\\
-0,&\text{otherwise},
+```math
+w(u)=
+\begin{cases}
+4u, & 0\le u\le \frac{1}{4},\\
+1, & \frac{1}{4}<u\le 2,\\
+3-u, & 2<u\le 3,\\
+0, & \text{otherwise}.
 \end{cases}
-$$
+```
 
 and study the von Mangoldt exponential sum and its continuous counterpart:
 
