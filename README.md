@@ -39,17 +39,14 @@ The order $\sqrt X(\log X)^3$ is classical. The manuscript develops explicit con
 
 ### 1. Smooth the prime sum
 
-Use the compactly supported weight
+Use the compactly supported weight defined by:
 
-```math
-w(u)=
-\begin{cases}
-4u, & 0\le u\le \frac{1}{4},\\
-1, & \frac{1}{4}<u\le 2,\\
-3-u, & 2<u\le 3,\\
-0, & \text{otherwise}.
-\end{cases}
-```
+| Range of $u$ | Value of $w(u)$ |
+| --- | --- |
+| $0\le u\le 1/4$ | $4u$ |
+| $1/4<u\le 2$ | $1$ |
+| $2<u\le 3$ | $3-u$ |
+| Otherwise | $0$ |
 
 and study the von Mangoldt exponential sum and its continuous counterpart:
 
